@@ -1,0 +1,1433 @@
+{
+ "6589": {
+  "hwcode": 25987,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 301989888,
+  "da2": 2181267456,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "AC8227L": {
+  "hwcode": 33063,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "AC8257": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "AC8259": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "CHROMEBOOK": {
+  "hwcode": 33173,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "ELBRUS": {
+  "hwcode": 1432,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "M": {
+  "hwcode": 26453,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MODEM": {
+  "hwcode": 2450,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT0571": {
+  "hwcode": 1393,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT0598": {
+  "hwcode": 1432,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT0907": {
+  "hwcode": 2311,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 16777216,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT0992": {
+  "hwcode": 2450,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1066": {
+  "hwcode": 4198,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1129": {
+  "hwcode": 4393,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1172": {
+  "hwcode": 4466,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1203": {
+  "hwcode": 4611,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1208": {
+  "hwcode": 4616,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1209": {
+  "hwcode": 4617,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1229": {
+  "hwcode": 4649,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1296": {
+  "hwcode": 4758,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1375": {
+  "hwcode": 4981,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT1471": {
+  "hwcode": 5233,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 2147483648,
+  "da1sig": 276,
+  "da2sig": 256
+ },
+ "MT2503": {
+  "hwcode": 25185,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT2523": {
+  "hwcode": 9507,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT2601": {
+  "hwcode": 9729,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 33583104,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT2625": {
+  "hwcode": 9765,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT3367": {
+  "hwcode": 33063,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT3369": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT3967": {
+  "hwcode": 14695,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT5932": {
+  "hwcode": 22834,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6225": {
+  "hwcode": 25125,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6226": {
+  "hwcode": 25126,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6236": {
+  "hwcode": 25142,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6238": {
+  "hwcode": 25144,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6253": {
+  "hwcode": 25171,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6255": {
+  "hwcode": 25173,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6256": {
+  "hwcode": 25174,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT625A": {
+  "hwcode": 25178,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6260": {
+  "hwcode": 25971,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2415939584,
+  "da2": 4043309056,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6261": {
+  "hwcode": 25185,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6268": {
+  "hwcode": 25192,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6270": {
+  "hwcode": 25200,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6276": {
+  "hwcode": 25206,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6280": {
+  "hwcode": 25216,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6291": {
+  "hwcode": 25233,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6357": {
+  "hwcode": 33128,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6516": {
+  "hwcode": 25878,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6570": {
+  "hwcode": 25968,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6571": {
+  "hwcode": 25969,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 33587200,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6572": {
+  "hwcode": 25970,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 33583104,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6573": {
+  "hwcode": 25971,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2415939584,
+  "da2": 4043309056,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6574": {
+  "hwcode": 25986,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6575": {
+  "hwcode": 25973,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 3254779904,
+  "da2": 3255009280,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6577": {
+  "hwcode": 25975,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 3254779904,
+  "da2": 3255009280,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6580": {
+  "hwcode": 25984,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6582": {
+  "hwcode": 25986,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6583": {
+  "hwcode": 25987,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 301989888,
+  "da2": 2181267456,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6589": {
+  "hwcode": 25987,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 301989888,
+  "da2": 2181267456,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6592": {
+  "hwcode": 26002,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 1114112,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6595": {
+  "hwcode": 26005,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 1114112,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6725": {
+  "hwcode": 26405,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6731": {
+  "hwcode": 26425,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6735": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6735G": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6737M": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6739": {
+  "hwcode": 26425,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6750": {
+  "hwcode": 26453,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6752": {
+  "hwcode": 26450,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 1114112,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6753": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6755": {
+  "hwcode": 26453,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6757": {
+  "hwcode": 26455,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6757D": {
+  "hwcode": 26455,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6758": {
+  "hwcode": 26456,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6759": {
+  "hwcode": 26456,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6761": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6762": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6763": {
+  "hwcode": 26467,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6765": {
+  "hwcode": 26469,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6767": {
+  "hwcode": 26519,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6768": {
+  "hwcode": 26472,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6769": {
+  "hwcode": 26472,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6771": {
+  "hwcode": 26481,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6775": {
+  "hwcode": 26485,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6779": {
+  "hwcode": 26489,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6781": {
+  "hwcode": 26497,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6785": {
+  "hwcode": 26501,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6789": {
+  "hwcode": 4616,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6795": {
+  "hwcode": 26517,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 1114112,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6797": {
+  "hwcode": 26519,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6799": {
+  "hwcode": 26521,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6833": {
+  "hwcode": 26675,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6835": {
+  "hwcode": 4617,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6835V": {
+  "hwcode": 4617,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6853": {
+  "hwcode": 26707,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6855": {
+  "hwcode": 4393,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6873": {
+  "hwcode": 26739,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6877": {
+  "hwcode": 26743,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6877V": {
+  "hwcode": 26743,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6878": {
+  "hwcode": 4981,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6880": {
+  "hwcode": 26757,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6880 MODEM": {
+  "hwcode": 2450,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6883": {
+  "hwcode": 26757,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6885": {
+  "hwcode": 26757,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6886": {
+  "hwcode": 4649,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6889": {
+  "hwcode": 26757,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6890": {
+  "hwcode": 26757,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6890 MODEM": {
+  "hwcode": 2450,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6891": {
+  "hwcode": 26771,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6893": {
+  "hwcode": 26771,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6895": {
+  "hwcode": 4466,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6897": {
+  "hwcode": 4611,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6899": {
+  "hwcode": 26777,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6983": {
+  "hwcode": 2311,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 16777216,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6985": {
+  "hwcode": 4758,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6989": {
+  "hwcode": 4662,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6989W": {
+  "hwcode": 4662,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6991": {
+  "hwcode": 4951,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT6993": {
+  "hwcode": 5233,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 2147483648,
+  "da1sig": 276,
+  "da2sig": 256
+ },
+ "MT7623": {
+  "hwcode": 34192,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT7682": {
+  "hwcode": 30338,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT7683": {
+  "hwcode": 34192,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT7686": {
+  "hwcode": 30342,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8127": {
+  "hwcode": 33063,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8135": {
+  "hwcode": 33077,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 301989888,
+  "da2": 2181267456,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8163": {
+  "hwcode": 33123,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8167": {
+  "hwcode": 33127,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8168": {
+  "hwcode": 33128,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8173": {
+  "hwcode": 33139,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 786432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8176": {
+  "hwcode": 33139,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 786432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8183": {
+  "hwcode": 26481,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8195": {
+  "hwcode": 33173,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8195 CHROMEBOOK": {
+  "hwcode": 33173,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8317": {
+  "hwcode": 25973,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 3254779904,
+  "da2": 3255009280,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8321": {
+  "hwcode": 25968,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8362": {
+  "hwcode": 33127,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8382": {
+  "hwcode": 25986,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8385": {
+  "hwcode": 26481,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8392": {
+  "hwcode": 26002,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 1114112,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8512": {
+  "hwcode": 34066,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 1114112,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8516": {
+  "hwcode": 33127,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8518": {
+  "hwcode": 34072,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8518 VOICEASSISTANT": {
+  "hwcode": 34072,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8521": {
+  "hwcode": 34192,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8590": {
+  "hwcode": 34192,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 2147483648,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8666": {
+  "hwcode": 26481,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8695": {
+  "hwcode": 34453,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8696": {
+  "hwcode": 34454,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8735A": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8761": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8765": {
+  "hwcode": 26425,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8766B": {
+  "hwcode": 26465,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8768T": {
+  "hwcode": 26469,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8781V": {
+  "hwcode": 4616,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "MT8791N": {
+  "hwcode": 26743,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "S": {
+  "hwcode": 26453,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "T": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "T,MT8735A": {
+  "hwcode": 26421,
+  "protocol": "Legacy",
+  "damode": "LEGACY",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "VOICEASSISTANT": {
+  "hwcode": 34072,
+  "protocol": "XFlash",
+  "damode": "XFLASH",
+  "da1": 2097152,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ },
+ "ZA": {
+  "hwcode": 4617,
+  "protocol": "XML",
+  "damode": "XML",
+  "da1": 33554432,
+  "da2": 1073741824,
+  "da1sig": 256,
+  "da2sig": 256
+ }
+}

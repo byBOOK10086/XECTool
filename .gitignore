@@ -1,0 +1,27 @@
+# Build outputs
+**/bin/
+**/obj/
+dist/
+.build/
+.vs/
+*.pdb
+*.user
+*.suo
+*.nupkg
+
+# Generated payload / single-file exe
+launcher/payload/*.zip
+launcher/payload/*.tmp
+XECToolPayload.zip
+
+# Python
+__pycache__/
+*.pyc
+server/xectool_users.db
+server/xectool_users.db-*
+server/*.secret
+*.sqlite
+
+# Local test output
+*.log
+test-output/

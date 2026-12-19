@@ -1,0 +1,8 @@
+﻿Antumbra (Penumbra) v2.0.0
+Project: https://github.com/shomykohai/penumbra
+License: GNU Affero General Public License v3.0 or later (see LICENSE-AGPL-3.0.txt)
+Binary: antumbra.exe (official release asset v2.0.0, unmodified)
+Source: https://github.com/shomykohai/penumbra/tree/v2.0.0
+
+VioletToolBox 通过独立进程调用 antumbra.exe 完成 MTK BROM/Preloader/DA
+协议通信、分区表读取与分区读写；antumbra.exe 未做修改。
