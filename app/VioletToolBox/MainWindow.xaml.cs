@@ -1064,8 +1064,9 @@ namespace WpfApp1
             if (violetDownloadView != null) violetDownloadView.Visibility = Visibility.Collapsed;
             
             UpdateButtonStates("Home");
-            // 自动启动更新程序
-            StartUpdateProgram();
+            // XECTool：不再启动原版 update.exe 自动更新器。
+            // 原版更新器会尝试从上游更新 VioletToolBox，并会在运行目录留下常驻 update.exe 进程，
+            // 导致单文件运行环境缓存无法正常清理。XECTool 的更新请通过本项目 GitHub Release 手动进行。
             
             
             _storageViewModel = new StorageViewModel();
