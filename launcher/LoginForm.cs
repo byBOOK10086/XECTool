@@ -107,7 +107,7 @@ internal sealed class LoginForm : Form
 
         var hint = new Label
         {
-            Text = "登录服务器地址由管理员提供，正式地址必须为 https://（本机联调可用 127.0.0.1）",
+            Text = "已预填 XEC Hub 登录服务器；自定义地址须为 https://（本机 127.0.0.1 可用 HTTP）",
             AutoSize = true,
             Location = new Point(132, 279),
             Font = new Font("Microsoft YaHei UI", 8.2F),

@@ -1,15 +1,44 @@
-# XECTool 登录 API（v1）
+# XECTool 登录 API
 
-XECTool 客户端每次启动都会弹出登录窗口，并向配置的登录服务器发送一次 HTTPS JSON 请求。只有服务器返回成功，才会释放并启动主程序。
+XECTool 客户端每次启动都会弹出登录窗口，并向登录服务器发送 JSON 请求。只有服务器返回成功，才会释放并启动主程序。
 
-- 基础地址（Base URL）：例如 `https://auth.example.com`（可带路径前缀）
-- 客户端登录接口：`POST {Base URL}/api/v1/auth/login`
+- 默认后端：**XEC Hub** `http://42.193.123.248:8010`，登录接口 `POST /api/login`（与 XEC 管理器共用账号）
+- 备用后端：独立参考服务端 [`server/xectool_server.py`](../server/xectool_server.py)，登录接口 `POST /api/v1/auth/login`
+- 客户端顺序：先请求 `{Base URL}/api/login`；仅当返回 **HTTP 404** 时回退到 `{Base URL}/api/v1/auth/login`
 - 字符集：UTF-8 JSON
-- 正式环境必须 HTTPS（客户端仅允许 `http://127.0.0.1` / `http://localhost` 做本机联调）
+- 默认 XEC Hub 目前只有 HTTP（:8010），客户端对内置的 `42.193.123.248:8010` 与本机回环地址允许 HTTP；其它自定义地址强制 HTTPS。**建议尽快给 XEC Hub 配置 HTTPS 反向代理。**
 - 超时：连接 10 秒、请求总 20 秒
 - 客户端不保存密码，不保存登录 token；仅保存服务器地址、账号名（可取消“记住账号”）和随机设备 ID
 
-## 1. 登录
+## 1. XEC Hub 登录（默认）
+
+`POST http://42.193.123.248:8010/api/login`
+
+### 请求
+
+```json
+{ "username": "你的 XEC Hub 账号", "password": "登录密码" }
+```
+
+客户端还会附带 `deviceId`、`client`、`version` 字段（XEC Hub 会忽略）。XEC Hub 注册接口为 `POST /api/register`，请求体 `{ "username": "...", "password": "..." }`（用户名 2–32 位、密码至少 6 位）。
+
+### 成功响应（HTTP 200）
+
+```json
+{ "ok": true, "token": "会话 token", "username": "账号", "is_admin": false }
+```
+
+客户端只判断 `ok: true` 并以 `username` 作为显示名；`token` 仅保留在内存，不写盘。
+
+### 失败响应（HTTP 200）
+
+```json
+{ "ok": false, "error": "用户名或密码错误" }
+```
+
+`error` 会原样展示给用户（例如“该账号已被停用”）。注意 XEC Hub 的业务失败常以 HTTP 200 + `ok:false` 返回。
+
+## 2. 独立参考服务端登录（回退）
 
 `POST /api/v1/auth/login`
 
@@ -83,7 +112,7 @@ HTTP 状态码非 2xx，或 `ok` 不为 true：
 | 429 | `too_many_attempts` | 尝试次数过多 |
 | 5xx | `server_error` | 服务端错误 |
 
-## 2. 健康检查
+## 3. 健康检查
 
 `GET /api/v1/health`
 
@@ -91,7 +120,7 @@ HTTP 状态码非 2xx，或 `ok` 不为 true：
 { "ok": true, "service": "XECTool Auth", "time": "2026-12-20T03:30:00Z" }
 ```
 
-## 3. 校验令牌（可选）
+## 4. 校验令牌（可选）
 
 `POST /api/v1/auth/verify`
 

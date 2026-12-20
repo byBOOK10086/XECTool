@@ -5,7 +5,7 @@ XECTool 是一个 Windows 平台的 Android 刷机/救砖工具箱，基于开�
 - 启动时 **账号密码登录**（每次重新打开都必须输入，密码不落盘）
 - **单文件 `XECTool.exe`**：内嵌完整运行环境，首次启动自动释放到 `%LocalAppData%\XECTool`
 - **MTK 专区全授权包读取适配**：87 个授权包自动封装 DA，支持 Antumbra 与 mtkclient 两套引擎
-- 内置配套的登录服务端参考实现（纯 Python 标准库 + SQLite + HTTPS 反向代理）
+- **已对接 XEC Hub 登录**（`http://42.193.123.248:8010`，与 XEC 账号体系共用）；另附独立参考服务端
 
 > 仅供学习、研究与自有设备维护使用。刷机有风险，使用前请自行确认机型、固件和分区匹配。
 
@@ -28,9 +28,9 @@ XECTool.exe
    `%LocalAppData%\XECTool\runtime\<payload-hash>\`
    （约 160 MB，只需一次，之后直接复用；不会把引擎文件散落到桌面）。
 3. 弹出登录窗口：
-   - **账号 / 密码**：由管理员在登录服务器上创建的账号
-   - **服务器**：你的 XECTool 登录服务器根地址，例如 `https://auth.example.com`
-   - 首次填好服务器地址后会记住；也可以由管理员在构建时写入默认值（见下文）
+   - **账号 / 密码**：你的 XEC Hub 账号（与 XEC 管理器同一套账号）
+   - **服务器**：已自动填好 `http://42.193.123.248:8010`，一般不用改
+   - 每次启动仍需重新输入密码；只记住账号和服务器地址
 4. 登录成功后才启动主界面。
 
 注意：
@@ -44,46 +44,42 @@ XECTool.exe
 
 ---
 
-## 登录服务端
+## 登录服务器（已对接 XEC Hub）
 
-服务端 API 协议见 [`docs/API.md`](docs/API.md)，参考实现位于 [`server/xectool_server.py`](server/xectool_server.py)。
+客户端默认向你的 **XEC Hub** 验证账号密码：
 
-### 快速启动
+- 地址：`http://42.193.123.248:8010`
+- 接口：`POST /api/login`
+- 请求：`{"username":"账号","password":"密码"}`
+- 成功：`{"ok":true,"token":"...","username":"账号","is_admin":false}`
+- 失败：`{"ok":false,"error":"用户名或密码错误"}`
 
-需要 Python 3.10+（只用标准库）。
+账号就是 XEC Hub 的账号，和 XEC 管理器、短码/云端功能使用同一个用户数据库。已有账号直接登录；新账号可通过 XEC Hub 的 `POST /api/register`（`{"username":"...","password":"..."}`，用户名 2–32 位、密码至少 6 位）或 XEC 客户端注册。XECTool 只调用 `/api/login` 校验，不保存密码，也不保存服务端返回的 token。
+
+> ⚠️ **传输安全**：当前 XEC Hub 只监听 HTTP `:8010`，没有 HTTPS。登录密码在公网上会明文传输；建议尽快给服务器配置域名 + HTTPS 反向代理（Caddy/Nginx），客户端已支持 `https://`。XECTool 只对内置的 `42.193.123.248:8010` 与本机回环地址允许 HTTP，其它自定义服务器地址强制 HTTPS。
+
+### 更换服务器地址
+
+`launcher/LauncherSettings.cs` 中已写入：
+
+```csharp
+public const string BuiltInServerUrl = "http://42.193.123.248:8010";
+```
+
+登录窗口仍可手动修改并记住服务器地址。启动参数 `--server URL` 或环境变量 `XECT_SERVER_URL` 可临时覆盖，但依然必须登录成功。
+
+### 独立参考服务端（可选）
+
+仓库另附独立的登录服务端 [`server/xectool_server.py`](server/xectool_server.py) 与协议 [`docs/API.md`](docs/API.md)（`POST /api/v1/auth/login`，纯标准库 + SQLite）。客户端的登录流程是：先请求 `{server}/api/login`；**仅当返回 HTTP 404 时**回退到 `{server}/api/v1/auth/login`。所以 XEC Hub 是默认后端，独立参考服务端也可用。
+
+参考服务端本机快速启动：
 
 ```bash
-# 1. 创建管理员/用户账号（密码至少 8 位；不传 --password 会交互输入）
-python server/xectool_server.py useradd admin --display-name "管理员"
-
-# 2. 启动服务端（生产环境请只监听 127.0.0.1，由 Caddy/Nginx 提供 HTTPS）
+python server/xectool_server.py useradd admin       # 交互输入密码
 python server/xectool_server.py serve --host 127.0.0.1 --port 8787
 ```
 
-先用 curl 检查：
-
-```bash
-curl -s http://127.0.0.1:8787/api/v1/health
-curl -s -X POST http://127.0.0.1:8787/api/v1/auth/login \
-  -H 'Content-Type: application/json' \
-  -d '{"username":"admin","password":"你的密码","deviceId":"test","client":"XECTool","version":"1.0.0"}'
-```
-
-更多部署说明（Caddy HTTPS、systemd、账号管理、备份）见 [`server/README.md`](server/README.md)。
-
-### 把服务器地址写进 exe
-
-默认 `launcher/LauncherSettings.cs` 的 `BuiltInServerUrl` 为空，首次启动时在登录窗口填写并保存即可。
-
-如果希望用户拿到 `XECTool.exe` 后**只需输入账号密码**，在 `launcher/LauncherSettings.cs` 中修改：
-
-```csharp
-public const string BuiltInServerUrl = "https://auth.example.com";
-```
-
-然后重新运行 `scripts/build-release.py`。登录窗口仍允许查看/修改服务器地址。
-
-客户端要求正式服务器地址必须为 `https://`；只有 `127.0.0.1` / `localhost` 本机联调允许 HTTP。可用 `--server URL` 或环境变量 `XECT_SERVER_URL` 临时覆盖服务器地址，但依然必须登录成功。
+更多部署说明见 [`server/README.md`](server/README.md)。
 
 ---
 
@@ -121,7 +117,7 @@ app/                     XECToolApp 源码（基于 VioletToolBox v3.7.0，已�
 launcher/                Windows 登录器 + 单文件启动器源码
   payload/               构建时生成的 XECToolPayload.zip（不入库）
 runtime/                 主程序运行所需的额外二进制组件（platform-tools、驱动、7-Zip 等）
-server/                  登录服务端参考实现与部署文档
+server/                  独立登录服务端参考实现（可选）与部署文档
 docs/                    API 协议说明
 scripts/                 构建脚本
 ```
@@ -130,7 +126,7 @@ scripts/                 构建脚本
 
 ```
 XECTool.exe（self-contained single-file）
-  ├─ 登录窗口（HTTPS POST /api/v1/auth/login）
+  ├─ 登录窗口（XEC Hub：POST /api/login；404 时回退参考服务端 /api/v1/auth/login）
   ├─ 校验通过后才进入下一步
   ├─ 内嵌 XECToolPayload.zip → %LocalAppData%\XECTool\runtime\<hash>\
   └─ 启动 XECToolApp.exe（工作目录为释放目录，正常主界面）

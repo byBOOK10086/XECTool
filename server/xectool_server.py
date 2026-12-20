@@ -230,6 +230,9 @@ class AuthHandler(BaseHTTPRequestHandler):
         elif path == "/api/v1/auth/verify":
             self._verify()
         else:
+            # 未读取请求体时不能复用 HTTP/1.1 连接，否则残余 body 会被当成
+            # 下一个请求行（表现为 501 Unsupported method）。
+            self.close_connection = True
             self._send(404, {"ok": False, "code": "not_found", "message": "接口不存在"})
 
     def _log_login(self, username: str, device_id: str, ok: bool, reason: str) -> None:

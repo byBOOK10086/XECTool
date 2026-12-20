@@ -9,6 +9,14 @@ internal sealed record LoginOutcome(bool Ok, string Message, string DisplayName 
 
 internal static class AuthClient
 {
+    // XEC Hub（https://42.193.123.248:8010）的登录接口：POST /api/login
+    // 返回 {ok, token, username, is_admin} 或 {ok:false, error:"..."}。
+    private const string HubLoginPath = "/api/login";
+
+    // 独立的 XECTool 参考服务端（server/xectool_server.py）使用 /api/v1/auth/login。
+    // 当 /api/login 返回 404 时回退到该接口，保持两种后端都可用。
+    private const string LegacyLoginPath = "/api/v1/auth/login";
+
     private static readonly HttpClient Http = new(new SocketsHttpHandler
     {
         ConnectTimeout = TimeSpan.FromSeconds(10),
@@ -26,21 +34,42 @@ internal static class AuthClient
         string deviceId,
         CancellationToken cancellationToken = default)
     {
-        string endpoint = serverUrl.TrimEnd('/') + "/api/v1/auth/login";
-        var requestBody = new
+        string payload = JsonSerializer.Serialize(new
         {
             username,
             password,
             deviceId,
             client = LauncherSettings.ClientName,
             version = LauncherSettings.ClientVersion
-        };
-        string payload = JsonSerializer.Serialize(requestBody);
+        });
 
+        LoginAttempt first = await TryEndpointAsync(
+            serverUrl, HubLoginPath, payload, username, cancellationToken).ConfigureAwait(false);
+        if (!first.EndpointMissing)
+            return first.Outcome;
+
+        LoginAttempt fallback = await TryEndpointAsync(
+            serverUrl, LegacyLoginPath, payload, username, cancellationToken).ConfigureAwait(false);
+        return fallback.Outcome;
+    }
+
+    private sealed record LoginAttempt(LoginOutcome Outcome, bool EndpointMissing);
+
+    private static async Task<LoginAttempt> TryEndpointAsync(
+        string serverUrl,
+        string path,
+        string payload,
+        string username,
+        CancellationToken cancellationToken)
+    {
+        string endpoint = serverUrl.TrimEnd('/') + path;
         using var request = new HttpRequestMessage(HttpMethod.Post, endpoint)
         {
             Content = new StringContent(payload, Encoding.UTF8, "application/json")
         };
+        // 每次登录只用一条短连接：XEC Hub 与参考服务端都是单次请求；
+        // 同时避免回退时第一台服务端（404 未读 body）影响下一请求的连接状态。
+        request.Headers.ConnectionClose = true;
         request.Headers.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
         request.Headers.UserAgent.ParseAdd($"XECTool/{LauncherSettings.ClientVersion}");
 
@@ -56,7 +85,7 @@ internal static class AuthClient
         }
         catch (JsonException)
         {
-            // 下面统一处理非 JSON 响应。
+            // 非 JSON 响应在下面统一处理。
         }
 
         using (document)
@@ -76,6 +105,7 @@ internal static class AuthClient
                 if (root.TryGetProperty("token", out JsonElement tokenElement) && tokenElement.ValueKind == JsonValueKind.String)
                     token = tokenElement.GetString() ?? "";
 
+                // 参考服务端：{ user: { displayName, username } }
                 if (root.TryGetProperty("user", out JsonElement userElement) && userElement.ValueKind == JsonValueKind.Object)
                 {
                     if (userElement.TryGetProperty("displayName", out JsonElement nameElement) && nameElement.ValueKind == JsonValueKind.String)
@@ -85,16 +115,27 @@ internal static class AuthClient
                         && userNameElement.ValueKind == JsonValueKind.String)
                         displayName = userNameElement.GetString() ?? "";
                 }
+
+                // XEC Hub：{ ok:true, token, username, is_admin }，没有独立 displayName。
+                if (string.IsNullOrWhiteSpace(displayName)
+                    && root.TryGetProperty("username", out JsonElement rootUsernameElement)
+                    && rootUsernameElement.ValueKind == JsonValueKind.String)
+                    displayName = rootUsernameElement.GetString() ?? "";
             }
 
             if (response.IsSuccessStatusCode && successFlag)
             {
                 if (string.IsNullOrWhiteSpace(displayName))
                     displayName = username;
-                return new LoginOutcome(true, "登录成功", displayName, token);
+                return new LoginAttempt(new LoginOutcome(true, "登录成功", displayName, token), false);
             }
 
             int code = (int)response.StatusCode;
+            bool endpointMissing = code == 404 && path == HubLoginPath;
+
+            if (endpointMissing)
+                return new LoginAttempt(new LoginOutcome(false, "登录接口不存在（HTTP 404）。"), true);
+
             if (string.IsNullOrWhiteSpace(message))
             {
                 message = code switch
@@ -109,7 +150,7 @@ internal static class AuthClient
                         : $"登录失败（HTTP {code}），请稍后再试。"
                 };
             }
-            return new LoginOutcome(false, message);
+            return new LoginAttempt(new LoginOutcome(false, message), false);
         }
     }
 
