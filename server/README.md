@@ -36,13 +36,15 @@ python xectool_server.py userenable admin
 python xectool_server.py serve --host 127.0.0.1 --port 8787 --db ./xectool_users.db
 ```
 
-然后可在 XECTool 登录窗口的“服务器”填写：
+登录窗口默认连接内置 XEC Hub，不显示服务器地址。要临时改用本参考服务端做联调，可启动 XECTool 时加参数或设置环境变量：
 
-```
-http://127.0.0.1:8787
+```powershell
+XECTool.exe --server http://127.0.0.1:8787
+# 或
+$env:XECT_SERVER_URL = "http://127.0.0.1:8787"; .\XECTool.exe
 ```
 
-（只建议本机测试这样用；登录窗口会记住该地址。）
+（仅建议本机测试这样用；覆盖不会绕过账号密码登录。）
 
 或者给服务端加自签/正式证书（客户端会校验证书，自签需导入系统受信任根）：
 

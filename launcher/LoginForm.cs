@@ -28,7 +28,6 @@ internal sealed class LoginForm : Form
 
     private readonly TextBox _usernameBox = new();
     private readonly TextBox _passwordBox = new();
-    private readonly TextBox _serverBox = new();
     private readonly CheckBox _rememberCheck = new();
     private readonly Button _loginButton = new();
     private readonly Button _quitButton = new();
@@ -55,7 +54,7 @@ internal sealed class LoginForm : Form
         AutoScaleMode = AutoScaleMode.Dpi;
         BackColor = PageBack;
         Font = new Font("Microsoft YaHei UI", 9.5F);
-        ClientSize = new Size(560, 520);
+        ClientSize = new Size(560, 470);
         FormBorderStyle = FormBorderStyle.FixedSingle;
         MaximizeBox = false;
         MinimizeBox = false;
@@ -100,31 +99,15 @@ internal sealed class LoginForm : Form
         _passwordBox.MaxLength = 256;
         Controls.Add(_passwordBox);
 
-        AddFieldLabel("服务器", 246);
-        ConfigureInput(_serverBox, new Point(132, 240), "https://auth.yourdomain.com");
-        _serverBox.MaxLength = 300;
-        Controls.Add(_serverBox);
-
-        var hint = new Label
-        {
-            Text = "已预填 XEC Hub 登录服务器；自定义地址须为 https://（本机 127.0.0.1 可用 HTTP）",
-            AutoSize = true,
-            Location = new Point(132, 279),
-            Font = new Font("Microsoft YaHei UI", 8.2F),
-            ForeColor = TextMuted,
-            BackColor = Color.Transparent
-        };
-        Controls.Add(hint);
-
         _rememberCheck.Text = "记住账号";
         _rememberCheck.AutoSize = true;
-        _rememberCheck.Location = new Point(130, 307);
+        _rememberCheck.Location = new Point(130, 238);
         _rememberCheck.ForeColor = TextDark;
         _rememberCheck.BackColor = Color.Transparent;
         _rememberCheck.Checked = true;
         Controls.Add(_rememberCheck);
 
-        _messageLabel.Location = new Point(42, 342);
+        _messageLabel.Location = new Point(42, 280);
         _messageLabel.Size = new Size(476, 48);
         _messageLabel.Font = new Font("Microsoft YaHei UI", 9.5F);
         _messageLabel.ForeColor = TextMuted;
@@ -132,7 +115,7 @@ internal sealed class LoginForm : Form
         _messageLabel.Text = "请输入账号和密码。密码只用于本次登录，不会保存在本机。";
         Controls.Add(_messageLabel);
 
-        _progressBar.Location = new Point(42, 401);
+        _progressBar.Location = new Point(42, 338);
         _progressBar.Size = new Size(476, 14);
         _progressBar.Style = ProgressBarStyle.Continuous;
         _progressBar.Minimum = 0;
@@ -140,12 +123,12 @@ internal sealed class LoginForm : Form
         _progressBar.Visible = false;
         Controls.Add(_progressBar);
 
-        ConfigureButton(_loginButton, "登录", new Point(132, 428), new Size(170, 44), primary: true);
+        ConfigureButton(_loginButton, "登录", new Point(132, 364), new Size(170, 44), primary: true);
         _loginButton.Click += async (_, _) => await TryLoginAsync();
         _loginButton.Font = new Font("Microsoft YaHei UI", 10.5F, FontStyle.Bold);
         Controls.Add(_loginButton);
 
-        ConfigureButton(_quitButton, "退出", new Point(318, 428), new Size(100, 44), primary: false);
+        ConfigureButton(_quitButton, "退出", new Point(318, 364), new Size(100, 44), primary: false);
         _quitButton.Click += (_, _) => Close();
         Controls.Add(_quitButton);
 
@@ -153,7 +136,7 @@ internal sealed class LoginForm : Form
         {
             Text = "XECTool " + LauncherSettings.ClientVersion,
             AutoSize = true,
-            Location = new Point(452, 486),
+            Location = new Point(452, 436),
             Font = new Font("Microsoft YaHei UI", 8F),
             ForeColor = TextMuted,
             BackColor = Color.Transparent
@@ -168,14 +151,6 @@ internal sealed class LoginForm : Form
             {
                 e.SuppressKeyPress = true;
                 _passwordBox.Focus();
-            }
-        };
-        _serverBox.KeyDown += (_, e) =>
-        {
-            if (e.KeyCode == Keys.Enter)
-            {
-                e.SuppressKeyPress = true;
-                _usernameBox.Focus();
             }
         };
         Shown += (_, _) =>
@@ -241,13 +216,6 @@ internal sealed class LoginForm : Form
 
     private void PopulateInitialValues()
     {
-        string? forced = LauncherSettings.GetStartupServerOverride();
-        string initialServer = !string.IsNullOrWhiteSpace(forced)
-            ? forced
-            : !string.IsNullOrWhiteSpace(_settings.ServerUrl)
-                ? _settings.ServerUrl
-                : LauncherSettings.BuiltInServerUrl;
-        _serverBox.Text = initialServer;
         _usernameBox.Text = _settings.Username;
         _rememberCheck.Checked = _settings.RememberUsername;
         _passwordBox.Text = "";
@@ -271,7 +239,6 @@ internal sealed class LoginForm : Form
         _busy = busy;
         _usernameBox.Enabled = !busy;
         _passwordBox.Enabled = !busy;
-        _serverBox.Enabled = !busy;
         _rememberCheck.Enabled = !busy;
         _loginButton.Enabled = !busy;
         _quitButton.Enabled = !busy;
@@ -298,15 +265,17 @@ internal sealed class LoginForm : Form
             return;
         }
 
+        // 服务器地址不再显示在登录窗口；默认使用内置的 XEC Hub。
+        // 仅开发/内网测试可通过 --server URL 或 XECT_SERVER_URL 环境变量覆盖。
         string server;
         try
         {
-            server = LauncherSettings.NormalizeServerUrl(_serverBox.Text);
+            server = LauncherSettings.NormalizeServerUrl(
+                LauncherSettings.GetStartupServerOverride() ?? LauncherSettings.BuiltInServerUrl);
         }
         catch (ArgumentException ex)
         {
-            ShowMessage(ex.Message, true);
-            _serverBox.Focus();
+            ShowMessage("登录服务器配置错误：" + ex.Message, true);
             return;
         }
 
@@ -314,7 +283,6 @@ internal sealed class LoginForm : Form
         _settings.RememberUsername = _rememberCheck.Checked;
         _settings.ServerUrl = server;
         try { _settings.Save(); } catch { /* 保存失败不影响本次登录 */ }
-        _serverBox.Text = server;
 
         _loginCts?.Dispose();
         _loginCts = new CancellationTokenSource();

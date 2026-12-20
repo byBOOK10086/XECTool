@@ -12,7 +12,8 @@ internal sealed class LauncherSettings
 
     /// <summary>
     /// 默认登录服务器：用户的 XEC Hub（http://42.193.123.248:8010）。
-    /// 账号即 XEC Hub 账号；登录调用其 POST /api/login。登录窗口仍可手动改写地址并记住；
+    /// 账号即 XEC Hub 账号；登录调用其 POST /api/login。登录窗口不显示服务器地址；
+    /// 开发/内网调试可用 --server URL 或 XECT_SERVER_URL 环境变量覆盖。
     /// 每次启动仍然必须重新输入账号和密码。
     /// </summary>
     public const string BuiltInServerUrl = "http://42.193.123.248:8010";
