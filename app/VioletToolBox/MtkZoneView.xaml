@@ -1,0 +1,348 @@
+<UserControl x:Class="WpfApp1.MtkZoneView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="700" d:DesignWidth="1200">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="XecTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Margin="12,0,12,12" Background="{StaticResource XecBg}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" MinWidth="600"/>
+            <ColumnDefinition Width="12"/>
+            <ColumnDefinition Width="380"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- 左栏：分区表 / 文件选择 / 操作 -->
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" MinHeight="150"/>
+                <RowDefinition Height="10"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="10"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- 分区表 -->
+            <Border Grid.Row="0" Style="{StaticResource XecCardStyle}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="14"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="220"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="分区表" Style="{StaticResource XecSectionTitle}"/>
+                        <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                            <Button x:Name="MtkSelectAllButton" Content="全选" Margin="0,0,6,0"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkSelectAllButton_Click"/>
+                            <Button x:Name="MtkUnselectAllButton" Content="取消全选"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkUnselectAllButton_Click"/>
+                            <Button x:Name="MtkChooseImageButton" Content="指定镜像" Margin="6,0,0,0"
+                                    Style="{StaticResource XecSmallBlueButton}"
+                                    Click="MtkChooseImageButton_Click"
+                                    ToolTip="先单击选中一行分区，再为它指定要写入的镜像"/>
+                        </StackPanel>
+                        <TextBlock x:Name="MtkPartitionCountTextBlock" Grid.Column="3"
+                                   Text="共 0 个 · 已选 0 · 可写镜像 0"
+                                   Style="{StaticResource XecMutedText}"
+                                   Margin="12,0,0,0"/>
+                        <Grid Grid.Column="4">
+                            <TextBox x:Name="MtkPartitionSearchBox"
+                                     Style="{StaticResource XecTextBoxStyle}"
+                                     TextChanged="MtkPartitionSearchBox_TextChanged"/>
+                            <TextBlock x:Name="MtkSearchPlaceholder" Text="请输入分区名称…"
+                                       FontFamily="{StaticResource XecFont}" FontSize="12.5"
+                                       Foreground="{StaticResource XecTextMuted}"
+                                       Margin="12,0,0,0" VerticalAlignment="Center"
+                                       IsHitTestVisible="False"/>
+                        </Grid>
+                    </Grid>
+
+                    <DataGrid x:Name="MtkPartitionGrid" Grid.Row="2"
+                              Style="{StaticResource XecDataGridStyle}"
+                              ColumnHeaderStyle="{StaticResource XecColumnHeaderStyle}"
+                              RowStyle="{StaticResource XecDataGridRowStyle}"
+                              CellStyle="{StaticResource XecDataGridCellStyle}">
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="选" Width="36">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                                  HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTextColumn Header="分区" Binding="{Binding Name}" Width="1.0*"
+                                                ElementStyle="{StaticResource XecCellTextStyle}"/>
+                            <DataGridTextColumn Header="起始地址" Binding="{Binding AddressDisplay}" Width="0.9*"
+                                                ElementStyle="{StaticResource XecCellTextStyle}"/>
+                            <DataGridTextColumn Header="大小" Binding="{Binding SizeDisplay}" Width="0.7*"
+                                                ElementStyle="{StaticResource XecCellTextStyle}"/>
+                            <DataGridTextColumn Header="镜像文件" Binding="{Binding FileDisplay}" Width="1.2*"
+                                                ElementStyle="{StaticResource XecCellTextStyle}"/>
+                            <DataGridTextColumn Header="状态" Binding="{Binding Status}" Width="0.8*"
+                                                ElementStyle="{StaticResource XecCellTextStyle}"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+
+            <!-- 文件选择 -->
+            <Border Grid.Row="2" Style="{StaticResource XecCardStyle}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="78"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="6"/>
+                        <ColumnDefinition Width="64"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- 授权包 + 引擎 -->
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="授权包" Style="{StaticResource XecFieldLabel}"/>
+                    <Grid Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="10"/>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="6"/>
+                            <ColumnDefinition Width="170"/>
+                        </Grid.ColumnDefinitions>
+                        <ComboBox x:Name="MtkBundleComboBox" Grid.Column="0"
+                                  Style="{StaticResource XecComboBoxStyle}"
+                                  SelectionChanged="MtkBundleComboBox_SelectionChanged"
+                                  ToolTip="内置授权包：选中后自动提取并填入 Preloader / DA1 / DA2 / Auth"/>
+                        <TextBlock Grid.Column="2" Text="引擎" Style="{StaticResource XecMutedText}"/>
+                        <ComboBox x:Name="MtkEngineComboBox" Grid.Column="4"
+                                  Style="{StaticResource XecComboBoxStyle}"
+                                  SelectionChanged="MtkEngineComboBox_SelectionChanged"
+                                  ToolTip="Antumbra（通用）/ mtkclient 深刷（通用，按授权包自动封装 DA）">
+                            <ComboBoxItem Content="Antumbra（通用）" Tag="antumbra"/>
+                            <ComboBoxItem Content="mtkclient 深刷" Tag="mtkclient"/>
+                        </ComboBox>
+                    </Grid>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Preloader" Style="{StaticResource XecFieldLabel}"/>
+                    <TextBox x:Name="MtkPreloaderPathTextBox" Grid.Row="2" Grid.Column="1" IsReadOnly="True"
+                             Style="{StaticResource XecTextBoxStyle}"/>
+                    <Button x:Name="MtkPreloaderBrowseButton" Grid.Row="2" Grid.Column="3" Content="浏览"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkPreloaderBrowseButton_Click"/>
+
+                    <TextBlock Grid.Row="4" Grid.Column="0" Text="DA1" Style="{StaticResource XecFieldLabel}"/>
+                    <TextBox x:Name="MtkDa1PathTextBox" Grid.Row="4" Grid.Column="1" IsReadOnly="True"
+                             Style="{StaticResource XecTextBoxStyle}"
+                             ToolTip="DA1.bin；也可直接选择完整的 MTK_DA_V5/V6 容器"/>
+                    <Button x:Name="MtkDa1BrowseButton" Grid.Row="4" Grid.Column="3" Content="浏览"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkDa1BrowseButton_Click"/>
+
+                    <TextBlock Grid.Row="6" Grid.Column="0" Text="DA2" Style="{StaticResource XecFieldLabel}"/>
+                    <TextBox x:Name="MtkDa2PathTextBox" Grid.Row="6" Grid.Column="1" IsReadOnly="True"
+                             Style="{StaticResource XecTextBoxStyle}"/>
+                    <Button x:Name="MtkDa2BrowseButton" Grid.Row="6" Grid.Column="3" Content="浏览"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkDa2BrowseButton_Click"/>
+
+                    <TextBlock Grid.Row="8" Grid.Column="0" Text="授权" Style="{StaticResource XecFieldLabel}"/>
+                    <TextBox x:Name="MtkAuthPathTextBox" Grid.Row="8" Grid.Column="1" IsReadOnly="True"
+                             Style="{StaticResource XecTextBoxStyle}"/>
+                    <Button x:Name="MtkAuthBrowseButton" Grid.Row="8" Grid.Column="3" Content="浏览"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkAuthBrowseButton_Click"/>
+
+                    <TextBlock Grid.Row="10" Grid.Column="0" Text="Scatter" Style="{StaticResource XecFieldLabel}"/>
+                    <TextBox x:Name="MtkScatterPathTextBox" Grid.Row="10" Grid.Column="1" IsReadOnly="True"
+                             Style="{StaticResource XecTextBoxStyle}"
+                             ToolTip="载入全量包 Scatter 后会自动匹配授权包与固件内 Preloader"/>
+                    <Button x:Name="MtkScatterBrowseButton" Grid.Row="10" Grid.Column="3" Content="浏览"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkScatterBrowseButton_Click"/>
+                </Grid>
+            </Border>
+
+            <!-- 操作 -->
+            <Border Grid.Row="4" Style="{StaticResource XecCardStyle}">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="8"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="6"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="8"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="8"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="8"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Button x:Name="MtkReadGptButton" Grid.Column="0" Content="读取分区表"
+                                Style="{StaticResource XecSoftBlueButton}"
+                                Click="MtkReadGptButton_Click"/>
+                        <Button x:Name="MtkReadPartitionsButton" Grid.Column="2" Content="读取分区"
+                                Style="{StaticResource XecSoftButton}"
+                                Click="MtkReadPartitionsButton_Click"/>
+                        <Button x:Name="MtkErasePartitionsButton" Grid.Column="4" Content="擦除分区"
+                                Style="{StaticResource XecDangerSoftButton}"
+                                Click="MtkErasePartitionsButton_Click"/>
+                        <Button x:Name="MtkWritePartitionsButton" Grid.Column="6" Content="写入分区"
+                                Style="{StaticResource XecPrimaryButton}"
+                                Click="MtkWritePartitionsButton_Click"/>
+                    </Grid>
+
+                    <Grid Grid.Row="2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0" Text="当前操作：" Style="{StaticResource XecFieldLabel}"/>
+                        <TextBlock x:Name="MtkBusyTextBlock" Grid.Column="1" Text="无"
+                                   FontFamily="{StaticResource XecFont}" FontSize="13"
+                                   Foreground="{StaticResource XecTextMuted}"
+                                   VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                                   Margin="0,0,8,0"/>
+                        <StackPanel Grid.Column="2" Orientation="Horizontal">
+                            <Button x:Name="MtkExportBundleButton" Content="导出授权包"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkExportBundleButton_Click"/>
+                            <Button x:Name="MtkVerifyLibraryButton" Content="校验" Margin="6,0,0,0"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkVerifyLibraryButton_Click"
+                                    ToolTip="核对内置授权库 SHA256"/>
+                            <Button x:Name="MtkFullFlashButton" Content="全量刷写" Margin="6,0,0,0"
+                                    Style="{StaticResource XecSmallBlueButton}"
+                                    Click="MtkFullFlashButton_Click"
+                                    ToolTip="救砖：按 Scatter 地址一次性写入全部下载项（仅 Antumbra 引擎）"/>
+                            <Button x:Name="MtkRebootButton" Content="重启设备" Margin="6,0,0,0"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkRebootButton_Click"/>
+                            <Button x:Name="MtkStopButton" Content="停止操作" Margin="6,0,0,0"
+                                    IsEnabled="False"
+                                    Style="{StaticResource XecSmallSoftButton}"
+                                    Click="MtkStopButton_Click"/>
+                        </StackPanel>
+                    </Grid>
+
+                    <ProgressBar x:Name="MtkProgressBar" Grid.Row="4"
+                                 Style="{StaticResource XecProgressBarStyle}"
+                                 Minimum="0" Maximum="100" Value="0"/>
+                </Grid>
+            </Border>
+        </Grid>
+
+        <!-- 右栏：执行日志 -->
+        <Border Grid.Column="2" Style="{StaticResource XecCardStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="8"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="8"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="6"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="执行日志" Style="{StaticResource XecSectionTitle}"/>
+                    <Border Grid.Column="2" Style="{StaticResource XecPillStyle}" MaxWidth="210">
+                        <TextBlock x:Name="MtkDeviceStatusTextBlock"
+                                   Text="未连接 · 让手机进入 BROM / Preloader 模式后点击“读取分区表”"
+                                   FontFamily="{StaticResource XecFont}" FontSize="11.5"
+                                   FontWeight="SemiBold" Foreground="{StaticResource XecTextMuted}"
+                                   TextTrimming="CharacterEllipsis"/>
+                    </Border>
+                </Grid>
+
+                <RichTextBox x:Name="MtkLogTextBox" Grid.Row="2"
+                             IsReadOnly="True"
+                             BorderThickness="0"
+                             Background="Transparent"
+                             FontFamily="{StaticResource XecFont}"
+                             FontSize="12.5"
+                             Foreground="{StaticResource XecText}"
+                             VerticalScrollBarVisibility="Auto"
+                             HorizontalScrollBarVisibility="Disabled"/>
+
+                <Grid Grid.Row="4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Column="0" Text="备份目录" Style="{StaticResource XecMutedText}" Margin="0,0,8,0"/>
+                    <TextBox x:Name="MtkBackupDirTextBox" Grid.Column="1"
+                             Style="{StaticResource XecTextBoxStyle}"
+                             ToolTip="读取分区的保存位置；导出授权包也保存在该目录的上级目录中"/>
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" Margin="6,0,0,0">
+                        <Button x:Name="MtkBackupBrowseButton" Content="选择"
+                                Style="{StaticResource XecSmallSoftButton}"
+                                Click="MtkBackupBrowseButton_Click"/>
+                        <Button x:Name="MtkOpenBackupButton" Content="打开" Margin="6,0,0,0"
+                                Style="{StaticResource XecSmallSoftButton}"
+                                Click="MtkOpenBackupButton_Click"/>
+                    </StackPanel>
+                </Grid>
+
+                <Grid Grid.Row="6">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock x:Name="MtkStatBundlesTextBlock" Text="87 个授权包" Style="{StaticResource XecMutedText}"/>
+                        <TextBlock Text="  ·  " Style="{StaticResource XecMutedText}"/>
+                        <TextBlock x:Name="MtkStatFilesTextBlock" Text="373 个文件" Style="{StaticResource XecMutedText}"/>
+                        <TextBlock Text="  ·  " Style="{StaticResource XecMutedText}"/>
+                        <TextBlock x:Name="MtkStatVendorsTextBlock" Text="3 个来源" Style="{StaticResource XecMutedText}"/>
+                    </StackPanel>
+                    <Button x:Name="MtkClearLogButton" Grid.Column="1" Content="清空日志"
+                            Style="{StaticResource XecSmallSoftButton}"
+                            Click="MtkClearLogButton_Click"/>
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

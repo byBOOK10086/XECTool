@@ -308,7 +308,7 @@ internal sealed class LoginForm : Form
             _progressBar.Value = 0;
             _progressBar.Visible = true;
             _launching = true;
-            await LaunchInnerAsync(token);
+            await LaunchInnerAsync(server, outcome.DisplayName, token);
         }
         catch (TaskCanceledException) when (!token.IsCancellationRequested)
         {
@@ -341,7 +341,7 @@ internal sealed class LoginForm : Form
         }
     }
 
-    private async Task LaunchInnerAsync(CancellationToken token)
+    private async Task LaunchInnerAsync(string server, string displayName, CancellationToken token)
     {
         try
         {
@@ -366,6 +366,13 @@ internal sealed class LoginForm : Form
                 UseShellExecute = false,
                 WindowStyle = ProcessWindowStyle.Normal
             };
+            // 把登录结果交给主界面（状态栏显示用户与服务器）；不传密码，也不传 token。
+            startInfo.ArgumentList.Add("--xec-user");
+            startInfo.ArgumentList.Add(string.IsNullOrWhiteSpace(displayName) ? "已登录用户" : displayName);
+            startInfo.ArgumentList.Add("--xec-server");
+            startInfo.ArgumentList.Add(server);
+            startInfo.ArgumentList.Add("--xec-version");
+            startInfo.ArgumentList.Add(LauncherSettings.ClientVersion);
             _child = Process.Start(startInfo) ?? throw new InvalidOperationException("无法启动 XECTool 主程序。");
 
             // 登录窗口隐藏，但登录器进程继续等待主程序退出并持有单实例互斥量。

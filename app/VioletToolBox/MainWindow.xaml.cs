@@ -1709,6 +1709,18 @@ namespace WpfApp1
 
         private async void CloseButton_Click(object sender, RoutedEventArgs e)
         {
+            // XECTool：新外壳存在时，旧版窗口的关闭按钮只关闭旧版窗口（返回外壳），
+            // 不做退出清理，也不结束整个程序；真正的清理与退出由外壳负责。
+            if (System.Windows.Application.Current.MainWindow is XecShellWindow shell
+                && !ReferenceEquals(shell, this))
+            {
+                deviceStatusTimer?.Stop();
+                deviceStatusTimer = null;
+                StopAutoMirrorTimer();
+                this.Close();
+                return;
+            }
+
             // 停止设备状态监控定时器
             deviceStatusTimer?.Stop();
             deviceStatusTimer = null;

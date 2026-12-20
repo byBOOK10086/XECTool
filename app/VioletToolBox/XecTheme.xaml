@@ -1,0 +1,359 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- XECTool 新界面主题（参考 KM Flash Tool 的浅色卡片风格，自绘资源，不含第三方素材） -->
+
+    <!-- 颜色 -->
+    <SolidColorBrush x:Key="XecBg" Color="#F6F6F9"/>
+    <SolidColorBrush x:Key="XecCard" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="XecInput" Color="#EFEFF4"/>
+    <SolidColorBrush x:Key="XecPrimary" Color="#0071E3"/>
+    <SolidColorBrush x:Key="XecPrimarySoft" Color="#E8F2FF"/>
+    <SolidColorBrush x:Key="XecDanger" Color="#D92D20"/>
+    <SolidColorBrush x:Key="XecDangerSoft" Color="#FAD0CD"/>
+    <SolidColorBrush x:Key="XecText" Color="#1C1C1E"/>
+    <SolidColorBrush x:Key="XecTextMuted" Color="#8E8E93"/>
+    <SolidColorBrush x:Key="XecSeparator" Color="#E5E5EA"/>
+    <SolidColorBrush x:Key="XecSuccess" Color="#12A150"/>
+    <SolidColorBrush x:Key="XecWarn" Color="#B25000"/>
+    <SolidColorBrush x:Key="XecBolt" Color="#FFC53D"/>
+
+    <FontFamily x:Key="XecFont">Microsoft YaHei UI</FontFamily>
+
+    <!-- 卡片 -->
+    <Style x:Key="XecCardStyle" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource XecCard}"/>
+        <Setter Property="CornerRadius" Value="12"/>
+        <Setter Property="Padding" Value="14"/>
+        <Setter Property="SnapsToDevicePixels" Value="True"/>
+    </Style>
+
+    <Style x:Key="XecPillStyle" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="CornerRadius" Value="12"/>
+        <Setter Property="Padding" Value="10,4"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <!-- 文本 -->
+    <Style x:Key="XecSectionTitle" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="20"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <Style x:Key="XecFieldLabel" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="13"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <Style x:Key="XecMutedText" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12"/>
+        <Setter Property="Foreground" Value="{StaticResource XecTextMuted}"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+    </Style>
+
+    <!-- 输入框 -->
+    <Style x:Key="XecTextBoxStyle" TargetType="TextBox">
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Height" Value="32"/>
+        <Setter Property="Padding" Value="10,0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="CaretBrush" Value="{StaticResource XecText}"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TextBox">
+                    <Border x:Name="Bd"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="8"
+                            SnapsToDevicePixels="True">
+                        <ScrollViewer x:Name="PART_ContentHost"
+                                      Margin="{TemplateBinding Padding}"
+                                      VerticalAlignment="Center"
+                                      Focusable="False"
+                                      HorizontalScrollBarVisibility="Hidden"
+                                      VerticalScrollBarVisibility="Hidden"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                            <Setter TargetName="Bd" Property="BorderBrush" Value="{StaticResource XecPrimary}"/>
+                            <Setter TargetName="Bd" Property="BorderThickness" Value="1.5"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter TargetName="Bd" Property="Opacity" Value="0.55"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="XecComboBoxStyle" TargetType="ComboBox">
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Height" Value="32"/>
+        <Setter Property="Padding" Value="8,0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+
+    <!-- 按钮模板 -->
+    <ControlTemplate x:Key="XecButtonTemplate" TargetType="Button">
+        <Border x:Name="Bd"
+                Background="{TemplateBinding Background}"
+                BorderBrush="{TemplateBinding BorderBrush}"
+                BorderThickness="{TemplateBinding BorderThickness}"
+                CornerRadius="10"
+                SnapsToDevicePixels="True">
+            <ContentPresenter HorizontalAlignment="Center"
+                              VerticalAlignment="Center"
+                              Margin="{TemplateBinding Padding}"
+                              RecognizesAccessKey="True"/>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.88"/>
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.74"/>
+            </Trigger>
+            <Trigger Property="IsEnabled" Value="False">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.42"/>
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+
+    <ControlTemplate x:Key="XecSmallButtonTemplate" TargetType="Button">
+        <Border x:Name="Bd"
+                Background="{TemplateBinding Background}"
+                BorderBrush="{TemplateBinding BorderBrush}"
+                BorderThickness="{TemplateBinding BorderThickness}"
+                CornerRadius="8"
+                SnapsToDevicePixels="True">
+            <ContentPresenter HorizontalAlignment="Center"
+                              VerticalAlignment="Center"
+                              Margin="{TemplateBinding Padding}"
+                              RecognizesAccessKey="True"/>
+        </Border>
+        <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.88"/>
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.74"/>
+            </Trigger>
+            <Trigger Property="IsEnabled" Value="False">
+                <Setter TargetName="Bd" Property="Opacity" Value="0.42"/>
+            </Trigger>
+        </ControlTemplate.Triggers>
+    </ControlTemplate>
+
+    <!-- 大按钮（操作区） -->
+    <Style x:Key="XecPrimaryButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecPrimary}"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="44"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecSoftButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="44"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecSoftBlueButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecPrimarySoft}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecPrimary}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="44"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecDangerSoftButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecDangerSoft}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecDanger}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="44"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <!-- 小按钮（浏览 / 辅助操作） -->
+    <Style x:Key="XecSmallSoftButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecSmallButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="Height" Value="30"/>
+        <Setter Property="Padding" Value="10,0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecSmallBlueButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecSmallButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecPrimarySoft}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecPrimary}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="30"/>
+        <Setter Property="Padding" Value="12,0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <!-- 顶部标签（胶囊） -->
+    <Style x:Key="XecTabButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecButtonTemplate}"/>
+        <Setter Property="Background" Value="{StaticResource XecInput}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Padding" Value="18,0"/>
+        <Setter Property="Margin" Value="0,0,10,0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecTabButtonActive" TargetType="Button" BasedOn="{StaticResource XecTabButton}">
+        <Setter Property="Background" Value="{StaticResource XecPrimarySoft}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecPrimary}"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+
+    <!-- 标题栏按钮 -->
+    <Style x:Key="XecTitleButton" TargetType="Button">
+        <Setter Property="Template" Value="{StaticResource XecSmallButtonTemplate}"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Width" Value="46"/>
+        <Setter Property="Height" Value="36"/>
+        <Setter Property="FontFamily" Value="Segoe MDL2 Assets"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="XecCloseButton" TargetType="Button" BasedOn="{StaticResource XecTitleButton}">
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+    </Style>
+
+    <!-- 进度条 -->
+    <Style x:Key="XecProgressBarStyle" TargetType="ProgressBar">
+        <Setter Property="Height" Value="8"/>
+        <Setter Property="Background" Value="{StaticResource XecSeparator}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecPrimary}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+    </Style>
+
+    <!-- 分区表 -->
+    <Style x:Key="XecDataGridStyle" TargetType="DataGrid">
+        <Setter Property="AutoGenerateColumns" Value="False"/>
+        <Setter Property="IsReadOnly" Value="True"/>
+        <Setter Property="HeadersVisibility" Value="Column"/>
+        <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+        <Setter Property="HorizontalGridLinesBrush" Value="#F0F0F5"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="RowHeight" Value="34"/>
+        <Setter Property="ColumnHeaderHeight" Value="36"/>
+        <Setter Property="CanUserAddRows" Value="False"/>
+        <Setter Property="CanUserDeleteRows" Value="False"/>
+        <Setter Property="CanUserResizeRows" Value="False"/>
+        <Setter Property="CanUserReorderColumns" Value="False"/>
+        <Setter Property="CanUserSortColumns" Value="False"/>
+        <Setter Property="SelectionUnit" Value="FullRow"/>
+        <Setter Property="SelectionMode" Value="Single"/>
+        <Setter Property="RowHeaderWidth" Value="0"/>
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/>
+        <Setter Property="ScrollViewer.VerticalScrollBarVisibility" Value="Auto"/>
+    </Style>
+
+    <Style x:Key="XecCellTextStyle" TargetType="TextBlock">
+        <Setter Property="Margin" Value="8,0"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12.5"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+    </Style>
+
+    <Style x:Key="XecColumnHeaderStyle" TargetType="DataGridColumnHeader">
+        <Setter Property="Height" Value="36"/>
+        <Setter Property="Background" Value="{StaticResource XecBg}"/>
+        <Setter Property="Foreground" Value="{StaticResource XecTextMuted}"/>
+        <Setter Property="FontFamily" Value="{StaticResource XecFont}"/>
+        <Setter Property="FontSize" Value="12"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="BorderThickness" Value="0,0,0,1"/>
+        <Setter Property="BorderBrush" Value="{StaticResource XecSeparator}"/>
+        <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        <Setter Property="VerticalContentAlignment" Value="Center"/>
+        <Setter Property="Padding" Value="8,0"/>
+    </Style>
+
+    <Style x:Key="XecDataGridRowStyle" TargetType="DataGridRow">
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="#F7F8FB"/>
+            </Trigger>
+            <Trigger Property="IsSelected" Value="True">
+                <Setter Property="Background" Value="{StaticResource XecPrimarySoft}"/>
+                <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style x:Key="XecDataGridCellStyle" TargetType="DataGridCell">
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+        <Style.Triggers>
+            <Trigger Property="IsSelected" Value="True">
+                <Setter Property="Background" Value="Transparent"/>
+                <Setter Property="Foreground" Value="{StaticResource XecText}"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+</ResourceDictionary>
