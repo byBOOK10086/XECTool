@@ -1,0 +1,3242 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-21T09:03:15+00:00",
+ "count": 74,
+ "bundles": [
+  {
+   "id": "Comm_MT2601_EE9BBEA1229A94CF",
+   "displayName": "通用 · MT2601 · EE9BBEA1229A94CF",
+   "chipLabel": "MT2601",
+   "chips": [
+    "MT2601"
+   ],
+   "file": "Comm_MT2601_EE9BBEA1229A94CF.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT2601_EE9BBEA1229A94CF.zip",
+   "size": 156963,
+   "sha256": "6b471a38f57068b3a21e00691e1717e01aa15313a3833a9efd1b4a1737b4a14d",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT2601_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 58976,
+     "sha256": "3ee236e31e9e2790918f485938cbdccaeb8984c0cbea33efe2e2bf6f300703bc"
+    },
+    {
+     "name": "MT2601_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 159688,
+     "sha256": "eebb8b38e9b1a89126285cb342b88a37a5e664a09777c45d843e6038b2d8ba41"
+    },
+    {
+     "name": "mt2601_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "13e31e02c9ab0eaf2c076abaf436117acb1db1faf098c3d9855b33e6723f0d56"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT3967_33E1574AE6C3370A",
+   "displayName": "通用 · MT3967 · 33E1574AE6C3370A",
+   "chipLabel": "MT3967",
+   "chips": [
+    "MT3967"
+   ],
+   "file": "Comm_MT3967_33E1574AE6C3370A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT3967_33E1574AE6C3370A.zip",
+   "size": 281974,
+   "sha256": "18375bd74c9993745889c2c1b6cbfa2dfaa2d81351f23b8f9f1628197f0d287b",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT3967_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 185768,
+     "sha256": "1db93e149e143effd2b73793a0c5bd9a05711bdc0ab62a7fa8569b5994f2f772"
+    },
+    {
+     "name": "MT3967_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 261384,
+     "sha256": "9fface46130196bed8e43b1d7f03f36ebcfc0bd715c498839a025157552c10e2"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6570_MT8321_E4B4A9071D39682D",
+   "displayName": "通用 · MT6570 / MT8321 · E4B4A9071D39682D",
+   "chipLabel": "MT6570 / MT8321",
+   "chips": [
+    "MT6570",
+    "MT8321"
+   ],
+   "file": "Comm_MT6570_MT8321_E4B4A9071D39682D.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6570_MT8321_E4B4A9071D39682D.zip",
+   "size": 221529,
+   "sha256": "e8635b0da540d3b3d89e1966f2927b5318019fa48b3b141c2831b0ba16cf1c3e",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6570_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 95224,
+     "sha256": "d1b5f229dc0af114898b63bce804a1e76cf6fa26c2200e508c9c5453ede314d2"
+    },
+    {
+     "name": "MT6570_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 252120,
+     "sha256": "f07129c0296dbd4b1227a9f79ddd8880ef2185b677ffc4caa6d38914335c2ec9"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6571_0CCE2B9945722576",
+   "displayName": "通用 · MT6571 · 0CCE2B9945722576",
+   "chipLabel": "MT6571",
+   "chips": [
+    "MT6571"
+   ],
+   "file": "Comm_MT6571_0CCE2B9945722576.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6571_0CCE2B9945722576.zip",
+   "size": 181040,
+   "sha256": "254e2c82352dd93c1d6969b19c643fca56cbddd34edc7d4eb420b2376b2e2c9a",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6571_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 59400,
+     "sha256": "7378c4d3a3669f2281b1057981a89ec80e15ecf8c55e0ffee626ff8f9fbd892a"
+    },
+    {
+     "name": "MT6571_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 222320,
+     "sha256": "e4912c304a3cce538af721b72397b18ee53c91c9e5e265a279af4e2d2b64cdf7"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6572_2EE5953397FDA8CA",
+   "displayName": "通用 · MT6572 · 2EE5953397FDA8CA",
+   "chipLabel": "MT6572",
+   "chips": [
+    "MT6572"
+   ],
+   "file": "Comm_MT6572_2EE5953397FDA8CA.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6572_2EE5953397FDA8CA.zip",
+   "size": 158189,
+   "sha256": "888405cb305fad37cde0851171e440a9886516765ef14e9f8497b8199107589e",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6572_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 60012,
+     "sha256": "a46c0d07bd2e31265641fb26171fa70db6e4764db43394941792a0b85d7f00ec"
+    },
+    {
+     "name": "MT6572_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 162000,
+     "sha256": "00ddde1697659f38e7ec46ce7c1a40aa25d75e5074973f2ef99be259c91141a3"
+    },
+    {
+     "name": "mt6572_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "4a7549d1c89a2a952bb6a8bc074f0a2dc2c48416ef1faabbd0d544fa32241a23"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6573_MT6260_E04AEFFAE7DA7611",
+   "displayName": "通用 · MT6573 / MT6260 · E04AEFFAE7DA7611",
+   "chipLabel": "MT6573 / MT6260",
+   "chips": [
+    "MT6573",
+    "MT6260"
+   ],
+   "file": "Comm_MT6573_MT6260_E04AEFFAE7DA7611.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6573_MT6260_E04AEFFAE7DA7611.zip",
+   "size": 76808,
+   "sha256": "8c96996687f0f18e2472274b5050763ae6e0d54a77743f2deb3b08ca6ce3fac2",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6573_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 89612,
+     "sha256": "24a49b5fba7f2389e5e24d02f1187f66c4c9613547c6d5657ed98b17bbf2dfcc"
+    },
+    {
+     "name": "MT6573_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 5712,
+     "sha256": "f533889aeb246a9219d005a683e5de2239335f78ab8d0b99d0701672adc556de"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6575_MT8317_3E14B09E41A25E28",
+   "displayName": "通用 · MT6575 / MT8317 · 3E14B09E41A25E28",
+   "chipLabel": "MT6575 / MT8317",
+   "chips": [
+    "MT6575",
+    "MT8317"
+   ],
+   "file": "Comm_MT6575_MT8317_3E14B09E41A25E28.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6575_MT8317_3E14B09E41A25E28.zip",
+   "size": 105214,
+   "sha256": "641929c9475833b35ffb34e2ae13444758dd5a74771c4ac1325b93938138f4ad",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6575_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 137308,
+     "sha256": "22cfb1d3408c46bc2c4a1110c71261329bab34384e753c4d5c20229a992f0c39"
+    },
+    {
+     "name": "MT6575_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 6104,
+     "sha256": "1d53d0c65b825785a4b3cc19d690dd16c3222258f944464fd64d23f1bdcf5fa7"
+    },
+    {
+     "name": "mt6575_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "401376830343b431bb1960d86f2765b101108e997a54357ff7676e8fad6f6f2f"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6577_02126ED58F1FB3CE",
+   "displayName": "通用 · MT6577 · 02126ED58F1FB3CE",
+   "chipLabel": "MT6577",
+   "chips": [
+    "MT6577"
+   ],
+   "file": "Comm_MT6577_02126ED58F1FB3CE.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6577_02126ED58F1FB3CE.zip",
+   "size": 106043,
+   "sha256": "7620597d3da2c34ebf7fdc45d6e2fc7c3b242974c49137f32da86a5566be09a3",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6577_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 136640,
+     "sha256": "5065bc3c828b6974441779f6b9feb127f47a48fa7544f55c9fb056d5ac42cf7f"
+    },
+    {
+     "name": "MT6577_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 6104,
+     "sha256": "5f9e868cb1df70edd7236e7fba0debb13c69723ca9bcb22e0fd3405d266d2582"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6580_8DFBE6B2CFE22E3C",
+   "displayName": "通用 · MT6580 · 8DFBE6B2CFE22E3C",
+   "chipLabel": "MT6580",
+   "chips": [
+    "MT6580"
+   ],
+   "file": "Comm_MT6580_8DFBE6B2CFE22E3C.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6580_8DFBE6B2CFE22E3C.zip",
+   "size": 199462,
+   "sha256": "c69f72e4460efcda40015d83a0039ba19877093d00228813416268934cf4d6c2",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6580_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 70624,
+     "sha256": "8a564c9c0408a37513b228afcefaf5aca153dcee712d2de2ca78deeb1c8c4258"
+    },
+    {
+     "name": "MT6580_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 236152,
+     "sha256": "ef71ac37073636ff5b2719185c01e0c8ef3e791e1a503c1539b04a57a35204b9"
+    },
+    {
+     "name": "mt6580_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "d943075dd1b6710bf44abcbabdd6911be76efb97d99ec147f2ed4a8b47f69dbc"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6582_MT6574_MT8382_70DA8E29CA6E0260",
+   "displayName": "通用 · MT6582 / MT6574 / MT8382 · 70DA8E29CA6E0260",
+   "chipLabel": "MT6582 / MT6574 / MT8382",
+   "chips": [
+    "MT6582",
+    "MT6574",
+    "MT8382"
+   ],
+   "file": "Comm_MT6582_MT6574_MT8382_70DA8E29CA6E0260.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6582_MT6574_MT8382_70DA8E29CA6E0260.zip",
+   "size": 155341,
+   "sha256": "56081037be3e9e3d1c76b55bbef50c4991f5c104edbe3647ab628dd55aac3d0f",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6582_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 52380,
+     "sha256": "fec1c4a5bead36c42c35cd19b4d4e48e881639afa1fc1843e715aa8a28d9b802"
+    },
+    {
+     "name": "MT6582_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 165564,
+     "sha256": "fd0e942cf3bd68594ffa31142d82f9025c18cc627811e9dd8f6f7fb0e15bcb83"
+    },
+    {
+     "name": "mt6582_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "6d077a31541128d5974dcf0ace5805d5b7772a6d809339d76a998d68fdc22f38"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6583_6589_6B35F483E3BEE2F2",
+   "displayName": "通用 · MT6583 / MT6589 · 6B35F483E3BEE2F2",
+   "chipLabel": "MT6583 / MT6589",
+   "chips": [
+    "MT6583",
+    "MT6589"
+   ],
+   "file": "Comm_MT6583_6589_6B35F483E3BEE2F2.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6583_6589_6B35F483E3BEE2F2.zip",
+   "size": 111656,
+   "sha256": "4407357420083af10fd3e197839dfa95320bb36f9f5c7363fe92e142ec069a30",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6583_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 135220,
+     "sha256": "00284904b04f6e358ca2c4d8c2084011fd07013a62d49eab9d82090655582e7c"
+    },
+    {
+     "name": "MT6583_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 14504,
+     "sha256": "f65b28a62a98beb0b63baa0490c4d594ad9df37d0225a195ded3ccb3e076b6b3"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6592_MT8392_65616D536C13F845",
+   "displayName": "通用 · MT6592 / MT8392 · 65616D536C13F845",
+   "chipLabel": "MT6592 / MT8392",
+   "chips": [
+    "MT6592",
+    "MT8392"
+   ],
+   "file": "Comm_MT6592_MT8392_65616D536C13F845.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6592_MT8392_65616D536C13F845.zip",
+   "size": 186800,
+   "sha256": "6b4d8bbcc50c6793c42728edbcb660870ea39ec66e3ef76bdcc192e047bc0f43",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6592_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 92284,
+     "sha256": "31395b7a61e319b917ddd9c68ff99dbb25689944c730f2e259eedb0bb66a17c9"
+    },
+    {
+     "name": "MT6592_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 183448,
+     "sha256": "85bda190a655983d83fee542fe95db468c2edef7f86890ffc43566bd7bbb37a5"
+    },
+    {
+     "name": "mt6592_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "7b2397eab429f351ff2cf89bd02da1f635f8f759380f4bacbee88c62889e6aad"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6595_2AA6A7DB03C73BF6",
+   "displayName": "通用 · MT6595 · 2AA6A7DB03C73BF6",
+   "chipLabel": "MT6595",
+   "chips": [
+    "MT6595"
+   ],
+   "file": "Comm_MT6595_2AA6A7DB03C73BF6.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6595_2AA6A7DB03C73BF6.zip",
+   "size": 209282,
+   "sha256": "43781a8ed65ca2982769e7aa6dc2a0d7699072e209bf9f6f5c3383800277462e",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6595_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 105960,
+     "sha256": "236f6edfa64a4323a6a1d8f7cc92c570c197ffb94e27465f586159f644a2ae9e"
+    },
+    {
+     "name": "MT6595_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 233392,
+     "sha256": "f10259e38713304ac4fe0fc9a5295084c4d7aa4d9b9317bb9549efcb586bbda3"
+    },
+    {
+     "name": "mt6595_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "8f136d8363ebb8d2e96ad618c7cc5bfa099c3b9b8bea42ccd3e5d0720f05d67d"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6725_21090B935DA11E59",
+   "displayName": "通用 · MT6725 · 21090B935DA11E59",
+   "chipLabel": "MT6725",
+   "chips": [
+    "MT6725"
+   ],
+   "file": "Comm_MT6725_21090B935DA11E59.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6725_21090B935DA11E59.zip",
+   "size": 307811,
+   "sha256": "29f5aba5ba6f361eff91f2a5c8b104ed075ab2e664ae6ee587556c778be4ed83",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6725_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 202488,
+     "sha256": "7a3955fbb98b0cdf49ca8219cec8ca97fed09718fd83b7c61266ff9129e97333"
+    },
+    {
+     "name": "MT6725_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 296380,
+     "sha256": "1a0eb1d54afe65d7a5e4d83e1dc0d219223e1478b64e2a9cdf87ef26b662a0e8"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6739_MT6731_MT8765_7A05DA55332BF82E",
+   "displayName": "通用 · MT6739 / MT6731 / MT8765 · 7A05DA55332BF82E",
+   "chipLabel": "MT6739 / MT6731 / MT8765",
+   "chips": [
+    "MT6739",
+    "MT6731",
+    "MT8765"
+   ],
+   "file": "Comm_MT6739_MT6731_MT8765_7A05DA55332BF82E.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6739_MT6731_MT8765_7A05DA55332BF82E.zip",
+   "size": 246388,
+   "sha256": "eb6c5ba2cc20e1e28fc0ed828820a63f0b1f814c1310ef0de6339fb4076c4894",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6739_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 124424,
+     "sha256": "786ced79a3f7eb618e434b0c19830e40c813fa5a59e8ef9e1f265ee0b8f8b28e"
+    },
+    {
+     "name": "MT6739_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 271868,
+     "sha256": "d9196811304e53935fbc0d61b7e5c6c4bb34d5948d4649731be54ca2dad8ca59"
+    },
+    {
+     "name": "mt6739_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "5b1befdd6c58d934a05d8e6d4ad259e296e3b9d2801885708b6bfe00a40babf4"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6750_98F3263C0E244AB4",
+   "displayName": "通用 · MT6750 · 98F3263C0E244AB4",
+   "chipLabel": "MT6750",
+   "chips": [
+    "MT6750"
+   ],
+   "file": "Comm_MT6750_98F3263C0E244AB4.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6750_98F3263C0E244AB4.zip",
+   "size": 274109,
+   "sha256": "dec6e56c79f49c13ed8207e5affec5ff47d76d90fb6d238ee85a6d52aceece28",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6755_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 220648,
+     "sha256": "f67fd156a9bcdb2d306852eb5a86cf28ebac4d01988a97c417775aa3d1a5c8a5"
+    },
+    {
+     "name": "MT6755_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 254680,
+     "sha256": "290faffd503b116423a118da5e1588de88061623b6f82e56c75d97ffc9ef4447"
+    },
+    {
+     "name": "mt6755_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "71308466f4fdfd61aafd4490a32f2ea020930352c2fdc2033ad487b2a82593dd"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6752_5CF1659CFCC5DC47",
+   "displayName": "通用 · MT6752 · 5CF1659CFCC5DC47",
+   "chipLabel": "MT6752",
+   "chips": [
+    "MT6752"
+   ],
+   "file": "Comm_MT6752_5CF1659CFCC5DC47.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6752_5CF1659CFCC5DC47.zip",
+   "size": 193980,
+   "sha256": "f881fb10d8775412f855f93eba96382b05b404b155553f16edce197888410395",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6752_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 87480,
+     "sha256": "160b83ea5cf8855b4c95967c486aa2a4b0326ff1a5051bf636cca65429d13b4e"
+    },
+    {
+     "name": "MT6752_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 226552,
+     "sha256": "e0f8b87833ef0710218dfe18ffd06d976ad5a91a3d072c261012ac91326dc058"
+    },
+    {
+     "name": "mt6752_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "29a6596e14922c9d8a9f37df0f4cab5dc5e85ef38d613cca96c8219ccdf64a95"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6757_MT6757D_DD25F5D8178A54F1",
+   "displayName": "通用 · MT6757 / MT6757D · DD25F5D8178A54F1",
+   "chipLabel": "MT6757 / MT6757D",
+   "chips": [
+    "MT6757",
+    "MT6757D"
+   ],
+   "file": "Comm_MT6757_MT6757D_DD25F5D8178A54F1.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6757_MT6757D_DD25F5D8178A54F1.zip",
+   "size": 288868,
+   "sha256": "a33cdf6240ba4e0c0f6e16842360ff3a11f2b4c286e8fad9e3f194bb102468d3",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6757_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 237528,
+     "sha256": "553249d64723a1975ec8676badf7401bb4739916686ab707c9c7e7baca25d057"
+    },
+    {
+     "name": "MT6757_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 252360,
+     "sha256": "4f354d5231fdacea4bdbbaf40640058c0d8c6660188edf05d29f4fe8e25fe0c4"
+    },
+    {
+     "name": "mt6757_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "4d732f2183f4a32560972db52e2ef20d730729b4065489778550e095c9183f82"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6758_32579F2E39E8CC85",
+   "displayName": "通用 · MT6758 · 32579F2E39E8CC85",
+   "chipLabel": "MT6758",
+   "chips": [
+    "MT6758"
+   ],
+   "file": "Comm_MT6758_32579F2E39E8CC85.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6758_32579F2E39E8CC85.zip",
+   "size": 357226,
+   "sha256": "94191c0cab30a5a76b6583046ad7258c84f0ba025b9f474684a32eef55a26ab8",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6758_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 246168,
+     "sha256": "53557a10159f8184ff1a15a94f44ceeae95466129385e9fdfa2444468576b701"
+    },
+    {
+     "name": "MT6758_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 340220,
+     "sha256": "b52dffb0858f5393ee6cf44d71a70123b8eda87368ad14afb579f6b214ebd71d"
+    },
+    {
+     "name": "mt6758_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "632bb2cb90afefd593b71d210db626b99c0ebff7413752d9b3973591833ac362"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6761_MT6762_MT3369_MT8766B_MT8761_AC8259_AC8257_AE2FFD06DA20B7B3",
+   "displayName": "通用 · MT6761 / MT6762 / MT3369 / MT8766B / MT8761 / AC8259 / AC8257 · AE2FFD06DA20B7B3",
+   "chipLabel": "MT6761 / MT6762 / MT3369 / MT8766B / MT8761 / AC8259 / AC8257",
+   "chips": [
+    "MT6761",
+    "MT6762",
+    "MT3369",
+    "MT8766B",
+    "MT8761",
+    "AC8259",
+    "AC8257"
+   ],
+   "file": "Comm_MT6761_MT6762_MT3369_MT8766B_MT8761_AC8259_AC8257_AE2FFD06DA20B7B3.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6761_MT6762_MT3369_MT8766B_MT8761_AC8259_AC8257_AE2FFD06DA20B7B3.zip",
+   "size": 349697,
+   "sha256": "6aa66b042510adca0403da0ec030d0ab1e18d0df2bfcc48555e6d630b32dc8a0",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6761_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 239144,
+     "sha256": "6da39adb5e7aea6f0b7868bbf91838907805d3449ef7dff8a801526f2197f9f9"
+    },
+    {
+     "name": "MT6761_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 332796,
+     "sha256": "31ac3dccab937adbe4ca9d4c8c56c1584266c93d25b2321e9c65b6f7718afe04"
+    },
+    {
+     "name": "mt6761_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "e15edfddcca2702d7c5f2796531889947d3ba666bed8152acf71a27f13834a2b"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6763_74AFBF1625CBA901",
+   "displayName": "通用 · MT6763 · 74AFBF1625CBA901",
+   "chipLabel": "MT6763",
+   "chips": [
+    "MT6763"
+   ],
+   "file": "Comm_MT6763_74AFBF1625CBA901.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6763_74AFBF1625CBA901.zip",
+   "size": 353948,
+   "sha256": "b87d1aeec3bbe8318633964f96d9dc2409a37b55ac54258ff5b456fb883a27ce",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6763_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 249896,
+     "sha256": "4136b9a77fded8f55de7a908d934a994e797d4da6781259ecc7c956d60c3f3b1"
+    },
+    {
+     "name": "MT6763_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 324380,
+     "sha256": "f16d2023ce64f30a41767c9499b90e130427ec831c49af40a6028fab4f1bd36a"
+    },
+    {
+     "name": "mt6763_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "98a569c5bdb6a05b9a2d93d484e926489415d065ecb8991bdf1033ca687fef17"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6765_MT8768t_356B30FBEB41B0D1",
+   "displayName": "通用 · MT6765 / MT8768T · 356B30FBEB41B0D1",
+   "chipLabel": "MT6765 / MT8768T",
+   "chips": [
+    "MT6765",
+    "MT8768T"
+   ],
+   "file": "Comm_MT6765_MT8768t_356B30FBEB41B0D1.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6765_MT8768t_356B30FBEB41B0D1.zip",
+   "size": 351242,
+   "sha256": "b2649a628675f24721f45400dd05c3651cd42c310ad7a81a55b67418be839e8c",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6765_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 237464,
+     "sha256": "c346abd330ea21b5dbf754f0ad2a84e30a9a9b4833fd9468eb8bbeb24fbeea59"
+    },
+    {
+     "name": "MT6765_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 332172,
+     "sha256": "658ff869c301fadc1a84a9409a55b5b5bdcf01524a1f904aad29a89a07ef2dec"
+    },
+    {
+     "name": "mt6765_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "9da60fd8d35527e9d1d643d8d81c6c4560e6cd5640c904a0e9a7206ecd582476"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6768_MT6769_7B8EFFF6F78A28A6",
+   "displayName": "通用 · MT6768 / MT6769 · 7B8EFFF6F78A28A6",
+   "chipLabel": "MT6768 / MT6769",
+   "chips": [
+    "MT6768",
+    "MT6769"
+   ],
+   "file": "Comm_MT6768_MT6769_7B8EFFF6F78A28A6.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6768_MT6769_7B8EFFF6F78A28A6.zip",
+   "size": 377037,
+   "sha256": "39958ccc4198b5ce2d7ac54e23600d6b2d7de9cf0be6dd4eb414bbb1898a1eb4",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6768_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 258072,
+     "sha256": "9e3d3ef4856f5719f1ac64550de41d0f95f8ac145b72ec6e7623b5fadbc784a3"
+    },
+    {
+     "name": "MT6768_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 361148,
+     "sha256": "32e598d38b3c8d57b3635676a31fc62bc24111e55296f0394bb9d04bbf404c8d"
+    },
+    {
+     "name": "mt6768_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "1374139e112b7961abf6571582c8330d879d956ff33ed39bd51c882ddec8a6c5"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6771_MT8385_MT8183_MT8666_BB4BFB63F0D5B74A",
+   "displayName": "通用 · MT6771 / MT8385 / MT8183 / MT8666 · BB4BFB63F0D5B74A",
+   "chipLabel": "MT6771 / MT8385 / MT8183 / MT8666",
+   "chips": [
+    "MT6771",
+    "MT8385",
+    "MT8183",
+    "MT8666"
+   ],
+   "file": "Comm_MT6771_MT8385_MT8183_MT8666_BB4BFB63F0D5B74A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6771_MT8385_MT8183_MT8666_BB4BFB63F0D5B74A.zip",
+   "size": 349929,
+   "sha256": "33d22b1f9d23a3ce0e0729f0f2fddbfac8b15181dbe0318e96299e70eef0a562",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6771_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 240168,
+     "sha256": "be779afe08c3e05d1cdb48fca4f8951a20bd03cca60e7d1be9767db20ad13857"
+    },
+    {
+     "name": "MT6771_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 328220,
+     "sha256": "5088daac4059be24d4b2ac82a89d0dc0d8baa93061d3fe182e5caf71568c68cc"
+    },
+    {
+     "name": "mt6771_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "898654d927bf5a9bcff40702801e1a498d013abcc4de406bbae1aa025a65e637"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6775_51FC92041BD48B41",
+   "displayName": "通用 · MT6775 · 51FC92041BD48B41",
+   "chipLabel": "MT6775",
+   "chips": [
+    "MT6775"
+   ],
+   "file": "Comm_MT6775_51FC92041BD48B41.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6775_51FC92041BD48B41.zip",
+   "size": 277913,
+   "sha256": "7bfc8c5b877de91b10267312fa5a9c6467e70d8aeaf8d5e3756cd1cf5d17031e",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6775_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 180972,
+     "sha256": "2dbf55fb3444343f1297521393278d2639628e93f8ec53a6d71e8f0902682a70"
+    },
+    {
+     "name": "MT6775_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 262464,
+     "sha256": "6104a21c74374b9a1ae7a53e62754ba6de331e99a74238bdd020cff8fc7a18df"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6779_B2D5A81FBCDB8B17",
+   "displayName": "通用 · MT6779 · B2D5A81FBCDB8B17",
+   "chipLabel": "MT6779",
+   "chips": [
+    "MT6779"
+   ],
+   "file": "Comm_MT6779_B2D5A81FBCDB8B17.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6779_B2D5A81FBCDB8B17.zip",
+   "size": 349199,
+   "sha256": "c35fe3b19ddbd8f473185d4eae33ece9310f4759f379d374fa5f2f889bdbcf8f",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6779_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 232392,
+     "sha256": "72bf168120849f686fed369d59a260567afbc0eba48084f25c8470e87dc09ba3"
+    },
+    {
+     "name": "MT6779_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 324764,
+     "sha256": "9d01181faeb23d44029ff875c96eff4fac1e68ecccec4fd9107f2bb9b0ec1e6a"
+    },
+    {
+     "name": "mt6779_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "859c6dce3baf937bdee85d5acf0061b584b5960057fff25e452f9d326adc7116"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6781_DBA30D30A288D241",
+   "displayName": "通用 · MT6781 · DBA30D30A288D241",
+   "chipLabel": "MT6781",
+   "chips": [
+    "MT6781"
+   ],
+   "file": "Comm_MT6781_DBA30D30A288D241.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6781_DBA30D30A288D241.zip",
+   "size": 338708,
+   "sha256": "afd13cba37c01443912c354d9e0e83e62db43967feacb9c69bfd6169d69322e5",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6781_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 221240,
+     "sha256": "9e5ed45908fbc7f577a4c364efe80615e8189e0c4b7b05e362f6ea35ba2c1556"
+    },
+    {
+     "name": "MT6781_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 315724,
+     "sha256": "33eba3daa3b6514ede4dd1d710267d45f8a688e88a6fb1d1d90cf855f9bff9c0"
+    },
+    {
+     "name": "mt6781_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "47f6d92ad871b7aa0ddc7c5d15f6246522872c0851daa40e97acaf9d426876b0"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6785_9F59E4023484A8FB",
+   "displayName": "通用 · MT6785 · 9F59E4023484A8FB",
+   "chipLabel": "MT6785",
+   "chips": [
+    "MT6785"
+   ],
+   "file": "Comm_MT6785_9F59E4023484A8FB.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6785_9F59E4023484A8FB.zip",
+   "size": 357196,
+   "sha256": "1c30fb7a59b4d636245d8cd62efc65249c7596e95c1dedd4e65945381c804809",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6785_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 237752,
+     "sha256": "b2039bc0cee2f91205f85f1d66ecffead29569d906436da8a0bd34b6781ad086"
+    },
+    {
+     "name": "MT6785_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 334396,
+     "sha256": "919ad6660e31d554114e1cd979684a92571feb05deb9b0fbb80f949a6c53c0e3"
+    },
+    {
+     "name": "mt6785_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "eec7575441c2099bfed1fd20ee3fbe85d5dbba520dde49d785996b26d78cceb5"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6795_D3B58B29E0A7D2DE",
+   "displayName": "通用 · MT6795 · D3B58B29E0A7D2DE",
+   "chipLabel": "MT6795",
+   "chips": [
+    "MT6795"
+   ],
+   "file": "Comm_MT6795_D3B58B29E0A7D2DE.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6795_D3B58B29E0A7D2DE.zip",
+   "size": 205465,
+   "sha256": "eb0559c0bf8a0f12aa6a106a64b3e9ea78243b9458757eaf7229ccb14f722587",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6795_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 100800,
+     "sha256": "6ae92eb06d6ca1e0bdabcc101a3e76b79ff333bc8d47bc689c32e36496cfd5d7"
+    },
+    {
+     "name": "MT6795_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 227064,
+     "sha256": "2905ae5665c36b6d915bcf5a299e1c599168e48316bf8a4847ab956a9768ed7b"
+    },
+    {
+     "name": "mt6795_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "6fbcf8af42028ced3b74cebc19df8093283f28d570915901a5db249a77486472"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6797_MT6767_38AE29BB0994EE7B",
+   "displayName": "通用 · MT6797 / MT6767 · 38AE29BB0994EE7B",
+   "chipLabel": "MT6797 / MT6767",
+   "chips": [
+    "MT6797",
+    "MT6767"
+   ],
+   "file": "Comm_MT6797_MT6767_38AE29BB0994EE7B.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6797_MT6767_38AE29BB0994EE7B.zip",
+   "size": 283472,
+   "sha256": "c645fb7c10a2036fce5612d0f697ee7a6ade9cee56fe0f02cb20a1ebd88946ee",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6797_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 230136,
+     "sha256": "040f98344ef367119901e9306995bed33b5f3d43f77b69e6b449d5028ed1a5bd"
+    },
+    {
+     "name": "MT6797_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 258248,
+     "sha256": "e7ad09de8ef025b9416ac4eca1c85938d3303c1aea462e5cfaa7c15721a1c45b"
+    },
+    {
+     "name": "mt6797_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "2464e4e3a7dd48ddf03240b39fd569d786ec9ac8cd134cfa0ef53997f786d86b"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6799_BAD911E3581DEEC7",
+   "displayName": "通用 · MT6799 · BAD911E3581DEEC7",
+   "chipLabel": "MT6799",
+   "chips": [
+    "MT6799"
+   ],
+   "file": "Comm_MT6799_BAD911E3581DEEC7.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6799_BAD911E3581DEEC7.zip",
+   "size": 256326,
+   "sha256": "2d6c2a5bc785ea2102a167058692dcfbc6879fdea883cef557981fa2801af92a",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6799_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 204536,
+     "sha256": "89907bf109b04ff45a908ff1d759f4b289c7ec697073ca0a5db1dd02fb89ce9d"
+    },
+    {
+     "name": "MT6799_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 214496,
+     "sha256": "fe79200e135a91ffacd1411faf222fdf4f381dab075c8798269f6b364f14d596"
+    },
+    {
+     "name": "mt6799_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "c0d5e29a81a0109dcfa16f39d279e1f091ae35333b5601c56cfa3c1f8c88261f"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6833_4899E5F2A6196191",
+   "displayName": "通用 · MT6833 · 4899E5F2A6196191",
+   "chipLabel": "MT6833",
+   "chips": [
+    "MT6833"
+   ],
+   "file": "Comm_MT6833_4899E5F2A6196191.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6833_4899E5F2A6196191.zip",
+   "size": 450448,
+   "sha256": "af6bbb1491033ab48e372b33ce9c5b16cb90403eafc3856285689425e3f696f0",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6833_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 333064,
+     "sha256": "a2e56ba698723022be7273d363c227d606aa81265a2c3a96ae578ec240e919a3"
+    },
+    {
+     "name": "MT6833_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 416092,
+     "sha256": "21ef28d3e389bee8458d2a744c3507618e31ddd08e00d1991cf2e535c6f40e0e"
+    },
+    {
+     "name": "mt6833_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "921590545eadd986ebdb152e268afea672e0d0930c43a0b25c5743623569ef03"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6853_CD81673363705106",
+   "displayName": "通用 · MT6853 · CD81673363705106",
+   "chipLabel": "MT6853",
+   "chips": [
+    "MT6853"
+   ],
+   "file": "Comm_MT6853_CD81673363705106.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6853_CD81673363705106.zip",
+   "size": 463877,
+   "sha256": "94e2fa033b6f1d5f777d58f9ebe8a7a5baceb0187ab98cbff023e9a8c09be798",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6853_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 352472,
+     "sha256": "a40ff90cfd4928530cf7c2c19f800dd096b8b3e3aa3f5672adc3c837aca49e0b"
+    },
+    {
+     "name": "MT6853_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 434716,
+     "sha256": "247357924808883aaf86089fcbf4b5cacb9bd4085306a0a2f388f604fe470e02"
+    },
+    {
+     "name": "mt6853_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "edb8c91ae9eb13c83d6172d25fc8e835510fe2a9371e18597cc7d34ac85c82db"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6873_B4838F212B7CAFE7",
+   "displayName": "通用 · MT6873 · B4838F212B7CAFE7",
+   "chipLabel": "MT6873",
+   "chips": [
+    "MT6873"
+   ],
+   "file": "Comm_MT6873_B4838F212B7CAFE7.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6873_B4838F212B7CAFE7.zip",
+   "size": 444164,
+   "sha256": "1bbf6ec6a781921d487c84a26b2fcd67c74c3e431c0e4343e80b2810ec5d0ca0",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6873_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 329880,
+     "sha256": "e6f47c4de3032c036f2288123e8fab407028192727b1e10ad4fd586d3506e8c2"
+    },
+    {
+     "name": "MT6873_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 419724,
+     "sha256": "6d2db3893b8f44ebda8f7c261dd457203c4bbb1451f9e1c9437ba7085fcdd9d6"
+    },
+    {
+     "name": "mt6873_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "19a10d6fba9d0fef479e36b71569cee5c986aeafd83816ddb3e2d5a225ea6099"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6877_MT6877V_MT8791N_C5A980FE9098B9D6",
+   "displayName": "通用 · MT6877 / MT6877V / MT8791N · C5A980FE9098B9D6",
+   "chipLabel": "MT6877 / MT6877V / MT8791N",
+   "chips": [
+    "MT6877",
+    "MT6877V",
+    "MT8791N"
+   ],
+   "file": "Comm_MT6877_MT6877V_MT8791N_C5A980FE9098B9D6.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6877_MT6877V_MT8791N_C5A980FE9098B9D6.zip",
+   "size": 567629,
+   "sha256": "114d1abb5bec1a5fe6949841624c9736b8b9797343300df0c808319927cb9e9a",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6877_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 454632,
+     "sha256": "22de3078dd478b867c64c2b57a74793f77131dde1488d6cae7e03690aa9b9f7b"
+    },
+    {
+     "name": "MT6877_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 542268,
+     "sha256": "531cc7c7203aa1ace3baa1504a59bdb05ec1c655dda3ed7154b5197462795a2c"
+    },
+    {
+     "name": "mt6877_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "514beb6a882f0c204dc1ff64172968094e0fd229fdbbe6ade331bd0beb9c853f"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6885_MT6883_MT6889_MT6880_MT6890_7F9C0ABBFF81A9B4",
+   "displayName": "通用 · MT6885 / MT6883 / MT6889 / MT6880 / MT6890 · 7F9C0ABBFF81A9B4",
+   "chipLabel": "MT6885 / MT6883 / MT6889 / MT6880 / MT6890",
+   "chips": [
+    "MT6885",
+    "MT6883",
+    "MT6889",
+    "MT6880",
+    "MT6890"
+   ],
+   "file": "Comm_MT6885_MT6883_MT6889_MT6880_MT6890_7F9C0ABBFF81A9B4.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6885_MT6883_MT6889_MT6880_MT6890_7F9C0ABBFF81A9B4.zip",
+   "size": 445502,
+   "sha256": "50a41722b8b195f2024c4d1ab5d0c8407f309d994ed5c3cf1c1969dd4af4c354",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6885_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 331688,
+     "sha256": "8730409aca1bab57b5db2e8d6dad3b8d814a535043be5498ab0a84c15eba8374"
+    },
+    {
+     "name": "MT6885_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 421948,
+     "sha256": "f3666bd386a222d652050ddbdf892733b9cad7c2ab394881c653e599298bb3a1"
+    },
+    {
+     "name": "mt6885_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "77378f8f83d2a36e478a388b1704af466515e054a92874bbb9dd53845a57610d"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT6891_MT6893_4A6C4F914216FE9E",
+   "displayName": "通用 · MT6891 / MT6893 · 4A6C4F914216FE9E",
+   "chipLabel": "MT6891 / MT6893",
+   "chips": [
+    "MT6891",
+    "MT6893"
+   ],
+   "file": "Comm_MT6891_MT6893_4A6C4F914216FE9E.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT6891_MT6893_4A6C4F914216FE9E.zip",
+   "size": 464492,
+   "sha256": "7f42498f0878d5779089ef8adec2496ad3a356e2d05df8b57663864d4c8337ef",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6893_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 348392,
+     "sha256": "596c61aa3b25a95d10ae1f611abca1ed9220c152962f3d66b649b562d260994e"
+    },
+    {
+     "name": "MT6893_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 438220,
+     "sha256": "41e0a737fd1524e2ffdfa054eb9ef7eff6a6fa1c78cee6c393bd6b040dd86242"
+    },
+    {
+     "name": "mt6893_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "6a3063c6227401afce591ce9d5699062bd1b1042c636bfed3fcd00fcd5e70952"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8127_MT3367_AC8227L_CE7815A261A376B6",
+   "displayName": "通用 · MT8127 / MT3367 / AC8227L · CE7815A261A376B6",
+   "chipLabel": "MT8127 / MT3367 / AC8227L",
+   "chips": [
+    "MT8127",
+    "MT3367",
+    "AC8227L"
+   ],
+   "file": "Comm_MT8127_MT3367_AC8227L_CE7815A261A376B6.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8127_MT3367_AC8227L_CE7815A261A376B6.zip",
+   "size": 198136,
+   "sha256": "6add9843decfd9d3084bda68c4b4f8c4b4247699d61f4b4c6da50d7794b1be1b",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8127_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 72232,
+     "sha256": "a45f6da96d9ed0d22c45c0fa3a10aacb8c33e84b5b605f89332252e04191a160"
+    },
+    {
+     "name": "MT8127_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 231620,
+     "sha256": "f472776ec70224cd19695f7e77b7d340c21aa364add5a1bc205efb5ad1d836dd"
+    },
+    {
+     "name": "mt8127_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "8b7f22771078ddcc6515b97ea8e2f12eda79eac969cd6ca014624cb2575f1e09"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8135_3C0562AB753CEF67",
+   "displayName": "通用 · MT8135 · 3C0562AB753CEF67",
+   "chipLabel": "MT8135",
+   "chips": [
+    "MT8135"
+   ],
+   "file": "Comm_MT8135_3C0562AB753CEF67.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8135_3C0562AB753CEF67.zip",
+   "size": 114332,
+   "sha256": "e704e4ef4fbb6aa2b647c10619acf74c57396617cbd45d2feef077bcf5838697",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8135_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 136752,
+     "sha256": "51b9794a81095bc29ea12c1fa24eab20a72d429ff2be61b0e0db8a8ed4fe569e"
+    },
+    {
+     "name": "MT8135_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 14844,
+     "sha256": "8a580a9300ae1c026b27394bc5505f49ebfab45c3f90a72ff6bbf9e56c2de148"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8163_EAAE08C8531871CB",
+   "displayName": "通用 · MT8163 · EAAE08C8531871CB",
+   "chipLabel": "MT8163",
+   "chips": [
+    "MT8163"
+   ],
+   "file": "Comm_MT8163_EAAE08C8531871CB.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8163_EAAE08C8531871CB.zip",
+   "size": 201301,
+   "sha256": "b0e5968d1d2f4ee0765acad48a8e48232de5d049dc804335e445ddc36d1433f6",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8163_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 65352,
+     "sha256": "662bae417999c33930bcd68d7e7b41af6da0c1da0cf776b9202b3fb5e8c16915"
+    },
+    {
+     "name": "MT8163_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 254872,
+     "sha256": "af41a0bdd7162c272f317fb9960977d2e62c0829a9f4d7a60b7c7720e24a6c35"
+    },
+    {
+     "name": "mt8163_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "92185a7501513c4836b68dd7baed19526c5e6dd3a7171a26fe4672398c49ffae"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8167_MT8516_MT8362_CF202E3F1E70B047",
+   "displayName": "通用 · MT8167 / MT8516 / MT8362 · CF202E3F1E70B047",
+   "chipLabel": "MT8167 / MT8516 / MT8362",
+   "chips": [
+    "MT8167",
+    "MT8516",
+    "MT8362"
+   ],
+   "file": "Comm_MT8167_MT8516_MT8362_CF202E3F1E70B047.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8167_MT8516_MT8362_CF202E3F1E70B047.zip",
+   "size": 311914,
+   "sha256": "f5b397bea9b424d316e3d26f70dc64284bea1512a92b1c8eff4e258f60f9280b",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8167_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 160136,
+     "sha256": "bdea0c74a9342954622124adeb0acec541157eccee80dea042a8779f1111ac53"
+    },
+    {
+     "name": "MT8167_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 350872,
+     "sha256": "8b83084d449c92153c28e4dc466a50b6d3a286c3fe1454d4de8015a3bd5ce33b"
+    },
+    {
+     "name": "mt8167_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "7bf98fa19b32eab41cf26578fe5017b3e277efa22f49e134ed4192c4634c8ecf"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8168_MT6357_451D62179AF52F0A",
+   "displayName": "通用 · MT8168 / MT6357 · 451D62179AF52F0A",
+   "chipLabel": "MT8168 / MT6357",
+   "chips": [
+    "MT8168",
+    "MT6357"
+   ],
+   "file": "Comm_MT8168_MT6357_451D62179AF52F0A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8168_MT6357_451D62179AF52F0A.zip",
+   "size": 319593,
+   "sha256": "2fd1b2405b15a10ada2c2766f469aa68c3781a855826a7c7a7adb187ec36e845",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8168_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 217528,
+     "sha256": "3ef36042075a27bedc69677168fcb59fdfcbb12228bd552a7626b78783c1453f"
+    },
+    {
+     "name": "MT8168_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 310904,
+     "sha256": "ebba25cd425fc0438724c1c80e65a45f86e5d476c6b82144dc0d99c28dd57c5b"
+    },
+    {
+     "name": "mt8168_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "5438a8b24766eff2c59292090bd9ef85b62dc986b8c8bc690e03f56997fb7f5c"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8173_0CE8786F4F32CC2D",
+   "displayName": "通用 · MT8173 · 0CE8786F4F32CC2D",
+   "chipLabel": "MT8173",
+   "chips": [
+    "MT8173"
+   ],
+   "file": "Comm_MT8173_0CE8786F4F32CC2D.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8173_0CE8786F4F32CC2D.zip",
+   "size": 196901,
+   "sha256": "bdc72c4c3e6ee2bc00da944e300d4a52abbdae5246785a5e5aefb02bdec1f783",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8173_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 95952,
+     "sha256": "4ae38b9d75175d2c955ef0bab199a836d89946c736d13844c1046b4809b52078"
+    },
+    {
+     "name": "MT8173_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 225584,
+     "sha256": "f1e51ae660dc4d78b2444cee7682223d5cc71f4c685486d208b2ef00b8778912"
+    },
+    {
+     "name": "mt8173_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "1fcc63e4eae171be11a89d5d49074ae4cf4120ec97a0b9571f267dcb922cdbf3"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8195_Chromebook_79ED05708EB1AABD",
+   "displayName": "通用 · MT8195 · 79ED05708EB1AABD",
+   "chipLabel": "MT8195",
+   "chips": [
+    "MT8195"
+   ],
+   "file": "Comm_MT8195_Chromebook_79ED05708EB1AABD.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8195_Chromebook_79ED05708EB1AABD.zip",
+   "size": 477598,
+   "sha256": "17b7d0aebe1aeec58af20ab64439f374683119dd54904495928f1c0a14c3bdfc",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8195_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 346536,
+     "sha256": "053addb409e0a6fb8d38a40c36268b8bfcf2811e9732da7a6f5195d4fbf7e0dc"
+    },
+    {
+     "name": "MT8195_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 444684,
+     "sha256": "315e7f489262a5d21e692c499c632fda8d378d7b03b23354ee40999b3a7d9891"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8512_9E7E28B6A611B058",
+   "displayName": "通用 · MT8512 · 9E7E28B6A611B058",
+   "chipLabel": "MT8512",
+   "chips": [
+    "MT8512"
+   ],
+   "file": "Comm_MT8512_9E7E28B6A611B058.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8512_9E7E28B6A611B058.zip",
+   "size": 266686,
+   "sha256": "2255dd13600a262e714a6dc6ac59480d1dca8aacbabeeb3b86b59ec7233bd1d9",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8512_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 186376,
+     "sha256": "a7e24b87862f04a99251ebc80a7308115323268342bffe46f5a2275dccef8964"
+    },
+    {
+     "name": "MT8512_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 240968,
+     "sha256": "6de6de48027c55213a2a4ae4cf11d4dc01cade8dd87e615cbdb38cc0163c4e09"
+    },
+    {
+     "name": "mt8512_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 612,
+     "sha256": "8ddddd00d6a54e872c341c65a178ec05b705fc2ee02974a634b60274506fb9b4"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8518_VoiceAssistant_EE257340078E2D3B",
+   "displayName": "通用 · MT8518 · EE257340078E2D3B",
+   "chipLabel": "MT8518",
+   "chips": [
+    "MT8518"
+   ],
+   "file": "Comm_MT8518_VoiceAssistant_EE257340078E2D3B.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8518_VoiceAssistant_EE257340078E2D3B.zip",
+   "size": 271284,
+   "sha256": "01aace31f57826801aef3579b1e10bf836a0fcad06c07f89c593c3a0f5dba3a2",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8518_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 202232,
+     "sha256": "a57bb7f9a440c75b3900250a0d70ce4ee215e7c0af126303a3ef04df18a5c4b6"
+    },
+    {
+     "name": "MT8518_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 236888,
+     "sha256": "0143cd033ecf46ac28fbc80a12abe5dea57026a9d028d261311da29e1eefc8e8"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8590_MT7683_MT8521_MT7623_8BC5022A064E946A",
+   "displayName": "通用 · MT8590 / MT7683 / MT8521 / MT7623 · 8BC5022A064E946A",
+   "chipLabel": "MT8590 / MT7683 / MT8521 / MT7623",
+   "chips": [
+    "MT8590",
+    "MT7683",
+    "MT8521",
+    "MT7623"
+   ],
+   "file": "Comm_MT8590_MT7683_MT8521_MT7623_8BC5022A064E946A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8590_MT7683_MT8521_MT7623_8BC5022A064E946A.zip",
+   "size": 174913,
+   "sha256": "1976f43b6ef4e6b547c486a44df7f506894e652082d4ed86b664cf2b0bbcd474",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8590_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 61260,
+     "sha256": "aa97f0c332e6dbd3afe93ad2deb226dc2693579746008b8cc600e1ce26236117"
+    },
+    {
+     "name": "MT8590_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 201900,
+     "sha256": "ecb1c4a155f874b0f919761cce024ce12eb32894581311289aa502cce6ca7099"
+    },
+    {
+     "name": "mt8590_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "f1c7aa26e28b82b37f2e9827c99996030af45ec8852e492a141dddd1bed0f95e"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8695_F7CA469B47D5007A",
+   "displayName": "通用 · MT8695 · F7CA469B47D5007A",
+   "chipLabel": "MT8695",
+   "chips": [
+    "MT8695"
+   ],
+   "file": "Comm_MT8695_F7CA469B47D5007A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8695_F7CA469B47D5007A.zip",
+   "size": 288428,
+   "sha256": "fe2eeecfc0d6e0c8cb124e6704efc16a092a1f17d826c041ef0fac4e5f4b441c",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8695_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 180152,
+     "sha256": "434253945a28ba1d7f72f3b4c3a6f4ae46c25c07bf6899f30a3578703856a543"
+    },
+    {
+     "name": "MT8695_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 296904,
+     "sha256": "8df14cd446ebc0b1353b3ead9032e874e9cdddb27a83685fbcc7022571205a05"
+    },
+    {
+     "name": "mt8695_payload.bin",
+     "role": "BROM_PAYLOAD",
+     "roleLabel": "BROM 漏洞载荷",
+     "size": 600,
+     "sha256": "16bea9ac9fb67fcdf6a58912a7742d2e37d6cb4c3584a9101600f94600aeb29e"
+    }
+   ]
+  },
+  {
+   "id": "Comm_MT8696_F865C2B939D6BFF5",
+   "displayName": "通用 · MT8696 · F865C2B939D6BFF5",
+   "chipLabel": "MT8696",
+   "chips": [
+    "MT8696"
+   ],
+   "file": "Comm_MT8696_F865C2B939D6BFF5.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Comm_MT8696_F865C2B939D6BFF5.zip",
+   "size": 341819,
+   "sha256": "0aea3239e59259b6a62d425e38bc3843c1a2bf31607f8cfc3147ac750c002346",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT8696_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 227240,
+     "sha256": "689980579bb79bb681ad4c530745c9c51e9d8bad8afe80b2708647d4c9c3c37c"
+    },
+    {
+     "name": "MT8696_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 333916,
+     "sha256": "1ce44c19bde0f4b44226644f44907241cc5317113283ec2710b01975f2a7e5aa"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6763_150236B489D3E2A5",
+   "displayName": "OPPO · MT6763 · 150236B489D3E2A5",
+   "chipLabel": "MT6763",
+   "chips": [
+    "MT6763"
+   ],
+   "file": "OPPO_MT6763_150236B489D3E2A5.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6763_150236B489D3E2A5.zip",
+   "size": 346288,
+   "sha256": "0d98d6b53a3075581e32aae783b4d2b3809889db95fb7b3eb2f835b6c9dbe524",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6763_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 229640,
+     "sha256": "621e444cd3ad4556b031cb54424ff19c187b9c5ec96e1f5730f4ee8b937f9bf0"
+    },
+    {
+     "name": "MT6763_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 312236,
+     "sha256": "37e9ac930e8917bad2154f676246dc861e3614fb585d49cdf97f7e980333557c"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6768_MT6769_8D7743BBCA843099",
+   "displayName": "OPPO · MT6768 / MT6769 · 8D7743BBCA843099",
+   "chipLabel": "MT6768 / MT6769",
+   "chips": [
+    "MT6768",
+    "MT6769"
+   ],
+   "file": "OPPO_MT6768_MT6769_8D7743BBCA843099.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6768_MT6769_8D7743BBCA843099.zip",
+   "size": 379796,
+   "sha256": "a78c2ae5c95779170576a4c51396993c3ced5a300fdd7734aa09138c40082b7d",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6768_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 258504,
+     "sha256": "87e7938d30b6fce64ce9a1d74fc52ad18821c137ace901fb3fcbc917f1deb38e"
+    },
+    {
+     "name": "MT6768_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 337788,
+     "sha256": "a2d6e3678ebf4c6e6de695e0b7ecba21c84faa27934fb0d7284bff4cd889ae88"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6771_MT8385_MT8183_MT8666_CF40FC548345493A",
+   "displayName": "OPPO · MT6771 / MT8385 / MT8183 / MT8666 · CF40FC548345493A",
+   "chipLabel": "MT6771 / MT8385 / MT8183 / MT8666",
+   "chips": [
+    "MT6771",
+    "MT8385",
+    "MT8183",
+    "MT8666"
+   ],
+   "file": "OPPO_MT6771_MT8385_MT8183_MT8666_CF40FC548345493A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6771_MT8385_MT8183_MT8666_CF40FC548345493A.zip",
+   "size": 350033,
+   "sha256": "706c5d6c3ece5919da32d52154b25550698c763820c0fd5ed2d853e9e1a41602",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6771_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 216632,
+     "sha256": "aa52c01b8e2810a680f6a061acc36e575ec2baaaf3d462b6b78c784dd84e6e6f"
+    },
+    {
+     "name": "MT6771_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 328220,
+     "sha256": "5088daac4059be24d4b2ac82a89d0dc0d8baa93061d3fe182e5caf71568c68cc"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6789_66F7C7352DCAC6B4",
+   "displayName": "OPPO · MT6789 · 66F7C7352DCAC6B4",
+   "chipLabel": "MT6789",
+   "chips": [
+    "MT6789"
+   ],
+   "file": "OPPO_MT6789_66F7C7352DCAC6B4.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6789_66F7C7352DCAC6B4.zip",
+   "size": 362609,
+   "sha256": "6d6593cc057e324ff8dea8fa635f2d78217a2af613e2ee89e5dfdb51a386dd36",
+   "files": [
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6789_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 413016,
+     "sha256": "b675db91923e3e446002c46211df2011d3988ecb117cba276a97cb94ef4a91d1"
+    },
+    {
+     "name": "MT6789_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 346304,
+     "sha256": "a03528dbc6a24a46cae46678287116b43f866161637874aca8160d994cceb3be"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6833_7CE38807F3DCFFAB",
+   "displayName": "OPPO · MT6833 · 7CE38807F3DCFFAB",
+   "chipLabel": "MT6833",
+   "chips": [
+    "MT6833"
+   ],
+   "file": "OPPO_MT6833_7CE38807F3DCFFAB.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6833_7CE38807F3DCFFAB.zip",
+   "size": 465933,
+   "sha256": "a84e071a34dc260b7b3b392a021254d10b48630cc25dd2a92d4a68734dab232f",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6833_15_2025_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 337208,
+     "sha256": "722bc21475bca1a6794ae0a703808d148b457768ee1258ca3532a758408b61b9"
+    },
+    {
+     "name": "MT6833_15_2025_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 410108,
+     "sha256": "c1591cdedb858c9640d64f27935254a521bc8eb9eecbc071676018994b0392c6"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6833_AE9FBFF54AC403B1",
+   "displayName": "OPPO · MT6833 · AE9FBFF54AC403B1",
+   "chipLabel": "MT6833",
+   "chips": [
+    "MT6833"
+   ],
+   "file": "OPPO_MT6833_AE9FBFF54AC403B1.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6833_AE9FBFF54AC403B1.zip",
+   "size": 466348,
+   "sha256": "1f8ce7b6b667818ad7f5d7029eada71d18fab09bacbfc8959a5e585834a76b31",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6833_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 338104,
+     "sha256": "dd1c29086ade21bd31c35728c613291da76d402bde73919489c550b117a4f022"
+    },
+    {
+     "name": "MT6833_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 410108,
+     "sha256": "c3a3eb7c2a7cf542979f3ae2394cd02cc82545083ec6b74963acb86fd33666d1"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6853_61B892A89F7AA20A",
+   "displayName": "OPPO · MT6853 · 61B892A89F7AA20A",
+   "chipLabel": "MT6853",
+   "chips": [
+    "MT6853"
+   ],
+   "file": "OPPO_MT6853_61B892A89F7AA20A.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6853_61B892A89F7AA20A.zip",
+   "size": 466569,
+   "sha256": "14c75d300b60724b3c18271dc948d0e75a8e22a54d9a51b3c71d5dcf8822aa6e",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6853_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 340760,
+     "sha256": "67f11d3211e2d42484b2457bdc954dd9f9bd3e33723a55dc14cab41036df1162"
+    },
+    {
+     "name": "MT6853_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 424636,
+     "sha256": "04f7c127aa4f7b521be127f50914fe721bde084852170d9faeed42e902c631be"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6873_E4B4592776A278B3",
+   "displayName": "OPPO · MT6873 · E4B4592776A278B3",
+   "chipLabel": "MT6873",
+   "chips": [
+    "MT6873"
+   ],
+   "file": "OPPO_MT6873_E4B4592776A278B3.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6873_E4B4592776A278B3.zip",
+   "size": 465553,
+   "sha256": "d65c0188229182dd3c516b81bebabbe8f5947495a271a474bc58b5e9a6ad8e6d",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6873_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 335848,
+     "sha256": "190a97db45bc3a884c3fee5dff0a9508accecd8d296900e262984b105cbfca31"
+    },
+    {
+     "name": "MT6873_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 419724,
+     "sha256": "6d2db3893b8f44ebda8f7c261dd457203c4bbb1451f9e1c9437ba7085fcdd9d6"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6877_MT6877V_MT8791N_657754778EBD522B",
+   "displayName": "OPPO · MT6877 / MT6877V / MT8791N · 657754778EBD522B",
+   "chipLabel": "MT6877 / MT6877V / MT8791N",
+   "chips": [
+    "MT6877",
+    "MT6877V",
+    "MT8791N"
+   ],
+   "file": "OPPO_MT6877_MT6877V_MT8791N_657754778EBD522B.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6877_MT6877V_MT8791N_657754778EBD522B.zip",
+   "size": 594190,
+   "sha256": "ff4e63c58e4bf8678e1632451de9d6d8221d7bc7b83cae46e790b71f5cd0e0d6",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6877_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 458936,
+     "sha256": "485a3a6a62535de105055cd1d7909af5ff0241bb436dfcd054423e46397f08c4"
+    },
+    {
+     "name": "MT6877_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 542268,
+     "sha256": "531cc7c7203aa1ace3baa1504a59bdb05ec1c655dda3ed7154b5197462795a2c"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6877_MT6877V_MT8791N_C436F042F11FAABC",
+   "displayName": "OPPO · MT6877 / MT6877V / MT8791N · C436F042F11FAABC",
+   "chipLabel": "MT6877 / MT6877V / MT8791N",
+   "chips": [
+    "MT6877",
+    "MT6877V",
+    "MT8791N"
+   ],
+   "file": "OPPO_MT6877_MT6877V_MT8791N_C436F042F11FAABC.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6877_MT6877V_MT8791N_C436F042F11FAABC.zip",
+   "size": 601120,
+   "sha256": "df484b4c1ff6c2d50f58d323dd6b683fa81576c2170939bddc719118dc8198b8",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6877_2025_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 458536,
+     "sha256": "ae4805d4caef431f9b650ad0ea66a43188b843d154279f318ce3e6ac1a2d6d2b"
+    },
+    {
+     "name": "MT6877_2025_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 558924,
+     "sha256": "d53cf9726cdd545915f51b9fdb7ad7945dab6eb5483fe52fc57c090079fa9621"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6885_MT6883_MT6889_MT6880_MT6890_B4D792E3AF473A17",
+   "displayName": "OPPO · MT6885 / MT6883 / MT6889 / MT6880 / MT6890 · B4D792E3AF473A17",
+   "chipLabel": "MT6885 / MT6883 / MT6889 / MT6880 / MT6890",
+   "chips": [
+    "MT6885",
+    "MT6883",
+    "MT6889",
+    "MT6880",
+    "MT6890"
+   ],
+   "file": "OPPO_MT6885_MT6883_MT6889_MT6880_MT6890_B4D792E3AF473A17.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6885_MT6883_MT6889_MT6880_MT6890_B4D792E3AF473A17.zip",
+   "size": 448589,
+   "sha256": "5659d0fd793efab603c89cfe50f2872dde4f7a11ece852ed4a2f7b9ef066cbf5",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6885_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 327840,
+     "sha256": "60876267129c90ac92da1028efe680da4092d109d95a8e49ef650104774f3839"
+    },
+    {
+     "name": "MT6885_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 405212,
+     "sha256": "73ab62a0bfa1841e0f58406eaed024faa41d76c22deea289860a8197ea1109d1"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6891_MT6893_777A03DBCB85DE7C",
+   "displayName": "OPPO · MT6891 / MT6893 · 777A03DBCB85DE7C",
+   "chipLabel": "MT6891 / MT6893",
+   "chips": [
+    "MT6891",
+    "MT6893"
+   ],
+   "file": "OPPO_MT6891_MT6893_777A03DBCB85DE7C.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6891_MT6893_777A03DBCB85DE7C.zip",
+   "size": 480546,
+   "sha256": "a33d23d30fed17e97b1cfd9b96d8ab7e9c21aea4236169021f6cc176694e1ebd",
+   "files": [
+    {
+     "name": "da_x.bin",
+     "role": "DA_X",
+     "roleLabel": "XFlash 协议扩展载荷",
+     "size": 16428,
+     "sha256": "b83ebbbff36e330713080e719856241065e51f732658f4b931399df0e17e00fd"
+    },
+    {
+     "name": "MT6893_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 352664,
+     "sha256": "705c419bc632924aad9a5f1d043d82c37f2ffbd34fcc4c8945bf2eaed4255f6a"
+    },
+    {
+     "name": "MT6893_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 432476,
+     "sha256": "cd0aab864c858cfd75cf1882b8447a92eece7dad32cea0e6457e4c1ea44cb891"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6895_11D74BEAA0ED8DAD",
+   "displayName": "OPPO · MT6895 · 11D74BEAA0ED8DAD",
+   "chipLabel": "MT6895",
+   "chips": [
+    "MT6895"
+   ],
+   "file": "OPPO_MT6895_11D74BEAA0ED8DAD.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6895_11D74BEAA0ED8DAD.zip",
+   "size": 456433,
+   "sha256": "475b0233d67c62cc43ed801236c2b954d278dabecef44d21a8c7199f7ffb1674",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 17304,
+     "sha256": "84de9ae90e2c839ba578419a7d963a3d8b2c44539db516201cbf73e09cf6972e"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6895_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 595232,
+     "sha256": "1dd59cb3da8f4ac94834dec22d76a439c77328eceacca132e3151c74d07408da"
+    },
+    {
+     "name": "MT6895_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 353444,
+     "sha256": "fc89007f25c867ae17546f2d4eeee72ecf168bce17673384fff0a045fb3edfc7"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6895_2C452938728FD6C1",
+   "displayName": "OPPO · MT6895 · 2C452938728FD6C1",
+   "chipLabel": "MT6895",
+   "chips": [
+    "MT6895"
+   ],
+   "file": "OPPO_MT6895_2C452938728FD6C1.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6895_2C452938728FD6C1.zip",
+   "size": 466951,
+   "sha256": "2a1d2cd7e8ba9605736d604918bafb098c7c031d00985cada9a157dc35746fae",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 17304,
+     "sha256": "84de9ae90e2c839ba578419a7d963a3d8b2c44539db516201cbf73e09cf6972e"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6895_2026_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 609104,
+     "sha256": "2290c97acbc63c53dd269ab56078857852f3aab18d58840eeab667e633130126"
+    },
+    {
+     "name": "MT6895_2026_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 365444,
+     "sha256": "cd77aeac5c1bfc7824af766feb72b8b6db7d79887bbe40d4e0e699286cac13dc"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6895_F180765F052447EE",
+   "displayName": "OPPO · MT6895 · F180765F052447EE",
+   "chipLabel": "MT6895",
+   "chips": [
+    "MT6895"
+   ],
+   "file": "OPPO_MT6895_F180765F052447EE.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6895_F180765F052447EE.zip",
+   "size": 498448,
+   "sha256": "47a3b0c1d803d3bf793fe1b87e4bcd00d64279510ebc8c92eb93dbae84b41fd2",
+   "files": [
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 33554432,
+     "sha256": "5e5410b0cc29060306620a813a3a5ca3cb71b7c569571bab5be6c111e2ccda68"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 701,
+     "sha256": "dcd870ba1dda75b01644917c1504f9a1a5248993109bfed2c1f97a01b161d6fc"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6895_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 609844,
+     "sha256": "e6f0b06893bfb47d0b9b91c6dcb4a50eb8280d84077761b71e96dc2e9d2c1a31"
+    },
+    {
+     "name": "MT6895_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 368772,
+     "sha256": "3211f13f62a405ef9e08da1898b7e70e7faf6df8957887d00eeded378cf6bb79"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6897_75D4AF248B1EFBD0",
+   "displayName": "OPPO · MT6897 · 75D4AF248B1EFBD0",
+   "chipLabel": "MT6897",
+   "chips": [
+    "MT6897"
+   ],
+   "file": "OPPO_MT6897_75D4AF248B1EFBD0.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6897_75D4AF248B1EFBD0.zip",
+   "size": 561261,
+   "sha256": "779ca327f0267d82d1570a89c08c59681d0e747d1bc34aeba0684f5f4e5f37e5",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "4ff1df0814f793e21cc81c8b11684a6d0d31eeefedec3245d30297d14bf45e5d"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 978,
+     "sha256": "46e7208b465676f4c08faa96e055db619784b0947a44b4fb08bc51a1a6c898e9"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "741ebce6e442622f045eb13fdb788fd6a1d5087c6cf874e7bacd7a8f284ec802"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "4ff1df0814f793e21cc81c8b11684a6d0d31eeefedec3245d30297d14bf45e5d"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6897_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 790464,
+     "sha256": "5c3863792c601627d4703ba61af794154d0cc6014c8bf9a72c9e587d86eac3c3"
+    },
+    {
+     "name": "MT6897_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 450156,
+     "sha256": "9ce53a519e0419a9cd2d38d206c9bae0cb9b81984ee343061fa0e7fe1828d3a6"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6897_7C1CC6C1D4762665",
+   "displayName": "OPPO · MT6897 · 7C1CC6C1D4762665",
+   "chipLabel": "MT6897",
+   "chips": [
+    "MT6897"
+   ],
+   "file": "OPPO_MT6897_7C1CC6C1D4762665.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6897_7C1CC6C1D4762665.zip",
+   "size": 560182,
+   "sha256": "fce8a67be7b2429cac53dc1954edc2baa750f3c16f612f9876d9b0b2cb91f172",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "e83c56afb663aa94995f522ded8517aba1cc74c017d4c6f281c76ee4444803fc"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 968,
+     "sha256": "640d10e3086922efce3067deea4f111c1911e59efeaf84a8f9f9b12eab9d6521"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "1314837e1594270f5e3b6fdc931a14fec0191b1be0e9190bb3ce05319766f05c"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "e83c56afb663aa94995f522ded8517aba1cc74c017d4c6f281c76ee4444803fc"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6897_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 789520,
+     "sha256": "ed15ec74182284131d6715744431b0d2202c18b2385c48f6bd62cad38d4c2c11"
+    },
+    {
+     "name": "MT6897_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 444444,
+     "sha256": "0bdcd5aeb7e7ce3644831b6df6f5edb7af72892daf53d68d289ac4ee4d2cab1c"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6897_925F2414E62E0929",
+   "displayName": "OPPO · MT6897 · 925F2414E62E0929",
+   "chipLabel": "MT6897",
+   "chips": [
+    "MT6897"
+   ],
+   "file": "OPPO_MT6897_925F2414E62E0929.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6897_925F2414E62E0929.zip",
+   "size": 561163,
+   "sha256": "6cdf51cb87722ea9f52cf7745802731c643f9081a7d08ced2c26e22879f576db",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "4ff1df0814f793e21cc81c8b11684a6d0d31eeefedec3245d30297d14bf45e5d"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 977,
+     "sha256": "36caee84c71f994a64a5d23d25af0eff0e339eaf2e6d66163d18217725c92ffa"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "741ebce6e442622f045eb13fdb788fd6a1d5087c6cf874e7bacd7a8f284ec802"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "4ff1df0814f793e21cc81c8b11684a6d0d31eeefedec3245d30297d14bf45e5d"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6897_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 790256,
+     "sha256": "0bf1b4947686b957317f7792dfedca5df9d8ae71e7ee76a96d8236b004c9e783"
+    },
+    {
+     "name": "MT6897_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 449484,
+     "sha256": "19817ad32698357a3a8c349a6b4a7aade4dbf059f80fca847acc79a3fcc2b65e"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6897_E1D2D8C89393F19F",
+   "displayName": "OPPO · MT6897 · E1D2D8C89393F19F",
+   "chipLabel": "MT6897",
+   "chips": [
+    "MT6897"
+   ],
+   "file": "OPPO_MT6897_E1D2D8C89393F19F.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6897_E1D2D8C89393F19F.zip",
+   "size": 560555,
+   "sha256": "b77b67f82503aeec1b4b0f60a8183d3b4e3e8b2ff778b63115f51b8224852b8e",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "e83c56afb663aa94995f522ded8517aba1cc74c017d4c6f281c76ee4444803fc"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 967,
+     "sha256": "2de13d78a7b5b5a5abce5835e3daaebed1c7a2b5e28e969e3e0e6bd2a90a7c06"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "1314837e1594270f5e3b6fdc931a14fec0191b1be0e9190bb3ce05319766f05c"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "e83c56afb663aa94995f522ded8517aba1cc74c017d4c6f281c76ee4444803fc"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6897_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 789520,
+     "sha256": "ac1b49ce32fcae472e2e9060983262b95f7fa0752130c4954be23975cbc94646"
+    },
+    {
+     "name": "MT6897_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 444444,
+     "sha256": "5e57f0c17317e3ff7bbde55b8ac6b9d2f1c3052b02fd8a67986b35bc1fc280d5"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6983_2EDCA3B856D7F5B2",
+   "displayName": "OPPO · MT6983 · 2EDCA3B856D7F5B2",
+   "chipLabel": "MT6983",
+   "chips": [
+    "MT6983"
+   ],
+   "file": "OPPO_MT6983_2EDCA3B856D7F5B2.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6983_2EDCA3B856D7F5B2.zip",
+   "size": 475540,
+   "sha256": "60b2c9cb5e7713f039de77e310a58188343c4443d1a36bf8cce7e7b73d7a674e",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "5a877be19a1235d4bb9b17affb6e7d4d37ac87aaaabe7360998f065e39735825"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 968,
+     "sha256": "df35cc023aa02b3c51d717e22de2f36374110d91464ef8213df00573073eaeff"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "fdeac222dbe5ffd6ba4340f59b685734f8476dc07a238d0c75e7e43db72951ae"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "5a877be19a1235d4bb9b17affb6e7d4d37ac87aaaabe7360998f065e39735825"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6983_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 584320,
+     "sha256": "5934d296e7b32826fb648bc542e42ddfd7564113429dd1d64b37e6ee34d9a14e"
+    },
+    {
+     "name": "MT6983_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 393952,
+     "sha256": "6264a28a9d35dd5d9c3771989c44d4b71af2c9182bcf8a21ad44aa517202be1f"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6983_573845449805CB44",
+   "displayName": "OPPO · MT6983 · 573845449805CB44",
+   "chipLabel": "MT6983",
+   "chips": [
+    "MT6983"
+   ],
+   "file": "OPPO_MT6983_573845449805CB44.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6983_573845449805CB44.zip",
+   "size": 471747,
+   "sha256": "c0eb5744d21a2f7f1a386637dad75b602c0939c1cc7e6a385e3e3e52b50e00b3",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6983_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 579552,
+     "sha256": "7c3dae8d44e0b1e1f3b9be55ae81b97c29ded01be4d264f6089ecad96174c159"
+    },
+    {
+     "name": "MT6983_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 392744,
+     "sha256": "6f85d83bb72ba8a7db4afa286bb26ed74145b83f1c07f45d3d11385308ed65e6"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6985_3A293AA7FD867847",
+   "displayName": "OPPO · MT6985 · 3A293AA7FD867847",
+   "chipLabel": "MT6985",
+   "chips": [
+    "MT6985"
+   ],
+   "file": "OPPO_MT6985_3A293AA7FD867847.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6985_3A293AA7FD867847.zip",
+   "size": 500182,
+   "sha256": "a2af3fa3d2ad31de85d7a763c5d72b9aa62abd2708268056148d1de4bd4a4b66",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "798cabadda74293205869ecd4be693b09a92bd1227e8a879589e5fa15bfbb7c4"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 978,
+     "sha256": "1c19c542b4f6386a9fb0d9dc5b82f3f0d1a6ec1462dfd2db5dfbb7f7c78d1957"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "2cad45c6aca236b04223de1d5832a7becf2f416fc6d8d0d3410495c2c57bfaad"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "798cabadda74293205869ecd4be693b09a92bd1227e8a879589e5fa15bfbb7c4"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6985_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 650296,
+     "sha256": "ceea5b5b59b21cea5f1eb8aee4a21c5db3cadee447e49849e15ab25a1f3d8a81"
+    },
+    {
+     "name": "MT6985_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 402152,
+     "sha256": "ab234807202f9a81da92762850e31d098ca1d8ea701c144d70cd1281e724eaef"
+    }
+   ]
+  },
+  {
+   "id": "OPPO_MT6991_9A98F2DA11615875",
+   "displayName": "OPPO · MT6991 · 9A98F2DA11615875",
+   "chipLabel": "MT6991",
+   "chips": [
+    "MT6991"
+   ],
+   "file": "OPPO_MT6991_9A98F2DA11615875.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/OPPO_MT6991_9A98F2DA11615875.zip",
+   "size": 562675,
+   "sha256": "de697bfcdadd70df5265959d7f839b7d30d6b399ec146d02a17a1601d057c0e6",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "053c710564a1bef6a4ca54b01199169b893168beadd090360578badb65bb4cf9"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 966,
+     "sha256": "d856e112c4c59300828b726fb4751f63bc8808f0fbbd2de02c076cc467bee56a"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "520e3feaaf77c0076e568ef7e0ac19fba351f0ac7b42696e1c829b82ca3197d7"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "053c710564a1bef6a4ca54b01199169b893168beadd090360578badb65bb4cf9"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6991_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 846248,
+     "sha256": "ab0b6b69f29af3126943843e67343ee01d00e98dbed5c78da59234ba9e3e0667"
+    },
+    {
+     "name": "MT6991_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 476120,
+     "sha256": "15f8ca581b65c37e562e74dba278bdcb520785ceca63eef6ffbf5624df68fc6e"
+    }
+   ]
+  },
+  {
+   "id": "Realme_MT6835_8900959441F16926",
+   "displayName": "Realme · MT6835 · 8900959441F16926",
+   "chipLabel": "MT6835",
+   "chips": [
+    "MT6835"
+   ],
+   "file": "Realme_MT6835_8900959441F16926.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Realme_MT6835_8900959441F16926.zip",
+   "size": 487001,
+   "sha256": "906fc2bbd13865e811320a1f6fb0167fa7d0f1c78c2abe69a397de102d35908d",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 122952,
+     "sha256": "fc0614400e39ff5b325236e6f0135b593f4c5a49fd25f4c2e79b83d9aaa3877a"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 33554432,
+     "sha256": "ee0b182bfe9b7c1a7b17f8abe4a88de92e3fda8832a1e2e403182f2dd2e2dd2e"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 678,
+     "sha256": "4dc011d9bc713cc7c51bf7137b2bf9bc5fd18bbfc1d35c86ad0fd3925c653aad"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6835_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 436420,
+     "sha256": "9d04db66539de5c8b0e35912f1007a29ade356776c6760eab8d678bf7a1545e0"
+    },
+    {
+     "name": "MT6835_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 374592,
+     "sha256": "b507dd7a33e36c635e31d9443c6484a5d1499b4b83e6b5ec5e6bfb5879119b80"
+    }
+   ]
+  },
+  {
+   "id": "Realme_MT6989_DD7B5FA879721DD7",
+   "displayName": "Realme · MT6989 · DD7B5FA879721DD7",
+   "chipLabel": "MT6989",
+   "chips": [
+    "MT6989"
+   ],
+   "file": "Realme_MT6989_DD7B5FA879721DD7.zip",
+   "url": "https://raw.githubusercontent.com/byBOOK10086/XECTool/main/mtk-cloud/Realme_MT6989_DD7B5FA879721DD7.zip",
+   "size": 583647,
+   "sha256": "6a1d2ee46a3d10ae005cf6c2af28cff23502db5170e6e06491a9f37b970a9e66",
+   "files": [
+    {
+     "name": "da_xml.bin",
+     "role": "DA_XML",
+     "roleLabel": "XML 协议扩展载荷",
+     "size": 26496,
+     "sha256": "f2c4b2c075bcf4ebd7d372b066fd282a9ac6113ad9c91daedaeba6ad733c90ad"
+    },
+    {
+     "name": "espresso.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "75ed18212c74d6f8689363302bc439b1857ad46b7faed6d65c8471e472b8c562"
+    },
+    {
+     "name": "espresso.json",
+     "role": "ESPRESSO_CONFIG",
+     "roleLabel": "DA2 配置描述",
+     "size": 968,
+     "sha256": "556c3bb865ca4d723e28b8bafed8dc3bf19c375a5d680004d4abdacd456820d7"
+    },
+    {
+     "name": "espresso_callback.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16384,
+     "sha256": "0e429c722e334c9e145fad69f1cc8c4f5af9a3bf69dd9571996235be40b8a98a"
+    },
+    {
+     "name": "espresso_tick.bin",
+     "role": "ESPRESSO",
+     "roleLabel": "DA2 载荷",
+     "size": 16800,
+     "sha256": "75ed18212c74d6f8689363302bc439b1857ad46b7faed6d65c8471e472b8c562"
+    },
+    {
+     "name": "extloader.bin",
+     "role": "EXTLOADER",
+     "roleLabel": "扩展加载器",
+     "size": 344,
+     "sha256": "38db67d9c81fe54d63af1c2acfea2f22613c5e23a1d2b14bb46d1f65b8df3e0a"
+    },
+    {
+     "name": "MT6989_DA1.bin",
+     "role": "DA1",
+     "roleLabel": "DA1 下载代理（第一阶段）",
+     "size": 883800,
+     "sha256": "184f3f29c3ff22d7a2bad3f93359124bf01da3b8f9c73dd35f0225c22d66a56f"
+    },
+    {
+     "name": "MT6989_DA2.bin",
+     "role": "DA2",
+     "roleLabel": "DA2 下载代理（主阶段）",
+     "size": 462392,
+     "sha256": "b405fc91d6a906ff33abda0a946bb1c86093c28bd51d8837852a3c7673db2791"
+    }
+   ]
+  }
+ ]
+}
